@@ -342,7 +342,7 @@ export default function Home() {
         </div>
         <img
           className="portrait"
-          src="https://framerusercontent.com/images/CKrN0vh57Fmw88MVN6IRZFt8k5Q.svg?width=554&height=494"
+          src="/images/CKrN0vh57Fmw88MVN6IRZFt8k5Q.svg"
           alt=""
         />
       </section>
@@ -352,10 +352,7 @@ export default function Home() {
         <div className="grid">
           <a className="project" href="#projetos">
             <div className="thumb">
-              <img
-                src="https://framerusercontent.com/images/7uc8a6sXDQSynBwntwZhreIoDNo.png?width=1551&height=1014"
-                alt=""
-              />
+              <img src="/images/7uc8a6sXDQSynBwntwZhreIoDNo.png" alt="" />
             </div>
             <div className="projectText">
               <h3 className="projectTitle">
