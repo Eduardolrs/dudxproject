@@ -24,7 +24,7 @@ export function HomePage() {
         <img
           className={styles.portrait}
           src="/images/portfolio/hero-portrait.svg"
-          alt="Retrato de Eduardo Ramalho"
+          alt="Retrato de Eduardo Ramalho sorrindo, de barba e cabelo curto, em pontilhado azul."
           width={407}
           height={362}
         />

@@ -25,7 +25,7 @@ export const case3: CaseStudy = {
   hero: {
     image: {
       src: "/images/portfolio/case3-thumb.jpg",
-      alt: "Telas da nova vitrine de vagas em um monitor",
+      alt: "Computador com a nova vitrine de vagas em destaque, cercado por outras telas do redesign, como detalhe da vaga e busca sem resultados.",
       width: 2800,
       height: 1885,
       position: "center bottom",
@@ -100,7 +100,7 @@ O projeto teve como objetivo central redesenhar a experiência de navegação e 
           images: [
             {
               src: "/images/portfolio/case3-hotjar.png",
-              alt: "Página de vagas com mapas de calor e gravações de navegação",
+              alt: "Telas da vitrine com anotações em notas adesivas, gravação do caminho do cursor e três mapas de calor, com a atenção concentrada no topo da página.",
               width: 2042,
               height: 1283,
             },
@@ -137,7 +137,7 @@ O projeto teve como objetivo central redesenhar a experiência de navegação e 
           images: [
             {
               src: "/images/portfolio/case3-previous-interface.jpg",
-              alt: "Vitrine de vagas antes do redesign",
+              alt: "Página em que o cabeçalho ocupa quase metade da tela e empurra as vagas para baixo. Os filtros se limitam a tecnologia, localização e faixa salarial.",
               width: 1000,
               height: 623,
             },
@@ -199,7 +199,7 @@ O projeto teve como objetivo central redesenhar a experiência de navegação e 
           images: [
             {
               src: "/images/portfolio/case3-usability-tests.png",
-              alt: "Fluxos de tela usados nos testes de usabilidade",
+              alt: "Quatro cenários de teste, cada um com três atividades: usar filtros, procurar a vaga e acessá-la. Setas levam às telas navegáveis de desktop e mobile.",
               width: 2399,
               height: 1262,
             },
@@ -295,7 +295,7 @@ O projeto teve como objetivo central redesenhar a experiência de navegação e 
           images: [
             {
               src: "/images/portfolio/case3-redesign-desktop.jpg",
-              alt: "Nova vitrine de vagas no desktop",
+              alt: "Vitrine com cabeçalho reduzido, vagas novas sinalizadas e filtros de tecnologia, tipo de vaga, cidade, senioridade, regime e faixa salarial.",
               width: 1500,
               height: 1065,
             },
@@ -310,7 +310,7 @@ O projeto teve como objetivo central redesenhar a experiência de navegação e 
           images: [
             {
               src: "/images/portfolio/case3-redesign-mobile.png",
-              alt: "Nova vitrine de vagas em três telas de celular",
+              alt: "Três telas de celular: busca por palavra-chave com filtros em atalhos, cartão de vaga completo e convite para criar perfil entre os resultados.",
               width: 1453,
               height: 938,
             },
@@ -338,7 +338,7 @@ O projeto teve como objetivo central redesenhar a experiência de navegação e 
           images: [
             {
               src: "/images/portfolio/case3-signups.jpg",
-              alt: "Gráfico de linha com a evolução dos cadastros mensais",
+              alt: "Gráfico de linha de abril a outubro de 2022. Os cadastros mensais caem a cerca de 7,5 mil em julho, saltam para quase 14 mil em agosto e chegam a cerca de 14,8 mil em outubro.",
               width: 2513,
               height: 910,
             },

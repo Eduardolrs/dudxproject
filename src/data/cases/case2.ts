@@ -26,7 +26,7 @@ export const case2: CaseStudy = {
   hero: {
     image: {
       src: "/images/portfolio/case2-hero.png",
-      alt: "Notebook exibindo o painel administrativo de pricing",
+      alt: "Notebook em uma mesa escura com a tela de cadastro de usuários do painel: busca, filtros e tabela com status de cada pessoa.",
       width: 1536,
       height: 1024,
     },
@@ -50,7 +50,7 @@ A situação se agravava pelo fator tempo. Com produtos de alta rotatividade e v
           images: [
             {
               src: "/images/portfolio/case2-flow-current.png",
-              alt: "Fluxo antigo, da pesquisa de mercado à atualização manual, com risco de inconsistência",
+              alt: "Sete etapas em sequência: pesquisa de mercado, planilhas, validação manual, troca de e-mails, atualização manual e conferência individual, até o risco de inconsistência, em vermelho.",
               width: 892,
               height: 248,
             },
@@ -116,7 +116,7 @@ O objetivo era construir um modelo mental sólido do sistema antes de propor qua
           images: [
             {
               src: "/images/portfolio/case2-flow-platform.png",
-              alt: "Fluxo novo, do painel centralizado aos logs e rastreabilidade",
+              alt: "Seis etapas em sequência: painel centralizado, importação validada, controle operacional, auditoria simplificada e gestão centralizada, até logs e rastreabilidade, em verde.",
               width: 891,
               height: 250,
             },
@@ -151,7 +151,7 @@ Os fluxos foram apresentados ao time de produto e desenvolvimento como base para
           images: [
             {
               src: "/images/portfolio/case2-flowcharts.png",
-              alt: "Fluxogramas detalhados dos módulos da plataforma",
+              alt: "Cinco fluxogramas que separam as ações do usuário das respostas do sistema, com pontos de decisão e caminhos de retorno.",
               width: 958,
               height: 906,
             },
@@ -191,7 +191,7 @@ Os fluxos foram apresentados ao time de produto e desenvolvimento como base para
           images: [
             {
               src: "/images/portfolio/case2-dashboard.png",
-              alt: "Wireframe da tela inicial com quatro cards",
+              alt: "Tela de boas-vindas com quatro atalhos: cadastrar usuários, planilha de preço, histórico de leitura e cadastrar empresa.",
               width: 1440,
               height: 772,
             },
@@ -215,7 +215,7 @@ Os fluxos foram apresentados ao time de produto e desenvolvimento como base para
           images: [
             {
               src: "/images/portfolio/case2-import-modal.png",
-              alt: "Wireframe do modal de importação de planilhas",
+              alt: "Janela com duas áreas para arrastar arquivos, uma para a planilha de preços e outra para a de códigos de barras, cada uma com modelo para baixar.",
               width: 1440,
               height: 851,
             },
@@ -241,7 +241,7 @@ O histórico registra cada leitura realizada pelos vendedores, cruzando produto,
           images: [
             {
               src: "/images/portfolio/case2-history.png",
-              alt: "Wireframe da tabela de histórico de leitura",
+              alt: "Tabela de leituras com data, usuário, cliente, estado, margem e markup, e filtros por cargo, data, CD e cliente no topo.",
               width: 1440,
               height: 851,
             },

@@ -29,7 +29,7 @@ export const projects: Project[] = [
       "Integrando definição de metas diárias ao fluxo operacional de uma plataforma mobile de vendas para o setor de bebidas.",
     thumb: {
       src: "/images/portfolio/case1-thumb.png",
-      alt: "Telas mobile do planejamento diário de performance",
+      alt: "Vendedor de uniforme segura um celular com as metas do dia abertas no aplicativo.",
       width: 1551,
       height: 1014,
     },
@@ -41,7 +41,7 @@ export const projects: Project[] = [
       "Estruturando uma operação de precificação que dependia inteiramente de planilhas manuais e processos descentralizados.",
     thumb: {
       src: "/images/portfolio/case2-thumb.png",
-      alt: "Telas do painel de gestão de pricing e margens",
+      alt: "Notebook com a tela de cadastro de usuários do painel de pricing.",
       width: 1659,
       height: 948,
       position: "center top",
@@ -54,7 +54,7 @@ export const projects: Project[] = [
       "Repensando a experiência de busca de vagas para ampliar a base ativa e aumentar a conversão de cadastros na plataforma.",
     thumb: {
       src: "/images/portfolio/case3-thumb.jpg",
-      alt: "Interface redesenhada da vitrine de vagas",
+      alt: "Computador com a nova vitrine de vagas, cercado por outras telas do redesign.",
       width: 2800,
       height: 1885,
     },
@@ -66,7 +66,7 @@ export const projects: Project[] = [
       "Pesquisa, mapeamento e redesign de fluxo para otimizar o processo de demonstração de interesse em uma plataforma de recrutamento tech.",
     thumb: {
       src: "/images/portfolio/case4-thumb.jpg",
-      alt: "Fluxo de candidatura em plataforma de recrutamento tech",
+      alt: "Notebook com o mapa da jornada do candidato na tela.",
       width: 1481,
       height: 941,
     },

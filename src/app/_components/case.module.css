@@ -7,7 +7,6 @@
   --rule: rgb(186, 186, 186);
   --muted: rgb(103, 103, 103);
   --display: Mohave, Arial, sans-serif;
-  --serif: Fraunces, Georgia, serif;
 
   background: rgb(240, 245, 249);
 }
@@ -249,11 +248,6 @@
   font-weight: 400;
   line-height: 1.6;
   letter-spacing: -0.02em;
-}
-
-.serif {
-  font-family: var(--serif);
-  font-weight: 500;
 }
 
 .divider {

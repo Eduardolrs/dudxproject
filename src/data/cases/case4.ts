@@ -25,10 +25,11 @@ export const case4: CaseStudy = {
   hero: {
     image: {
       src: "/images/portfolio/case4-thumb.jpg",
-      alt: "Notebook exibindo o mapa da jornada do candidato",
+      alt: "Notebook com o mapa da jornada do candidato na tela: etapas em colunas, com pontos de contato, ações, objetivos e variação de emoções em linhas.",
       width: 1481,
       height: 941,
     },
+    caption: "Jornada do candidato - do primeiro contato com a vaga ao pós-candidatura",
   },
   closingDivider: true,
   sections: [
@@ -51,13 +52,13 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           images: [
             {
               src: "/images/portfolio/case4-before-1.jpg",
-              alt: "Cartão de vaga com o botão Criar perfil para demonstrar interesse",
+              alt: "Cartão de vaga na lista com o botão Criar perfil para demonstrar interesse ao lado de Ver detalhes.",
               width: 1134,
               height: 435,
             },
             {
               src: "/images/portfolio/case4-before-2.jpg",
-              alt: "Cartão de vaga com o botão Tenho interesse",
+              alt: "O mesmo cartão com o botão Tenho interesse, que permitia se candidatar sem abrir a vaga.",
               width: 1134,
               height: 435,
             },
@@ -165,7 +166,7 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           images: [
             {
               src: "/images/portfolio/case4-journey.jpg",
-              alt: "Mapa da jornada do candidato por etapa",
+              alt: "Mapa com 17 etapas. A linha de emoção começa alta, cai no meio do percurso e volta a subir nas etapas finais.",
               width: 1585,
               height: 630,
             },
@@ -188,7 +189,7 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           images: [
             {
               src: "/images/portfolio/case4-current-flow.jpg",
-              alt: "Fluxograma da candidatura antes das mudanças",
+              alt: "Fluxograma com muitas decisões e desvios entre login, cadastro e aprovação do perfil, e três saídas diferentes ao longo do caminho.",
               width: 1502,
               height: 665,
             },
@@ -246,7 +247,7 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           images: [
             {
               src: "/images/portfolio/case4-hypotheses.jpg",
-              alt: "Quadro com notas adesivas organizadas por hipótese",
+              alt: "Quadro com uma ideia por coluna. As linhas registram o que acreditamos, como verificar, o que medir e quando estaremos certos.",
               width: 1820,
               height: 549,
             },
@@ -275,7 +276,7 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           images: [
             {
               src: "/images/portfolio/case4-login.jpg",
-              alt: "Página de login antes e depois da revisão",
+              alt: "Antes, botão claro de baixo contraste e link de cadastro quase invisível. Depois, botão azul-escuro e a opção Cadastrar grátis em destaque.",
               width: 1409,
               height: 667,
             },
@@ -298,7 +299,7 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           images: [
             {
               src: "/images/portfolio/case4-button-states.png",
-              alt: "Quatro estados do botão de interesse na página da vaga",
+              alt: "Quatro versões do botão: ativo, interesse já enviado, convite para tornar o perfil visível e bloqueado, com a explicação do motivo ao lado.",
               width: 915,
               height: 662,
             },
@@ -321,7 +322,7 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           images: [
             {
               src: "/images/portfolio/case4-after.jpg",
-              alt: "Cartão de vaga apenas com o botão Ver detalhes",
+              alt: "Cartão de vaga na lista apenas com o botão Ver detalhes.",
               width: 1134,
               height: 435,
             },
@@ -341,7 +342,7 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           images: [
             {
               src: "/images/portfolio/case4-recruiter-panel.jpg",
-              alt: "Painel de recrutadores antes e depois do alternador",
+              alt: "Antes, uma lista única de recomendados. Depois, duas abas separam recomendados e candidaturas, e uma medalha identifica quem foi recomendado.",
               width: 1500,
               height: 743,
             },
@@ -370,7 +371,7 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           images: [
             {
               src: "/images/portfolio/case4-results.jpg",
-              alt: "Gráfico de linha com a queda no volume de candidaturas",
+              alt: "Gráfico de linha de agosto de 2022 a julho de 2023. O volume tem pico em janeiro, cai até abril e se mantém baixo nos meses seguintes.",
               width: 2009,
               height: 583,
             },

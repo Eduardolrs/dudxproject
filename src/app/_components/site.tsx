@@ -1,6 +1,5 @@
 import "@fontsource/dm-mono/latin-500.css";
 import "@fontsource/montserrat/latin-700.css";
-import "@fontsource/fraunces/latin-500-italic.css";
 import "@fontsource/mohave/latin-400-italic.css";
 import "@fontsource/mohave/latin-500.css";
 import "@fontsource/mohave/latin-700.css";

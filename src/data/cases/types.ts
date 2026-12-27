@@ -28,7 +28,7 @@ export type Block =
   | { type: "note"; text: string }
   | { type: "disclaimer"; text: string }
   | { type: "callout"; text: string }
-  | { type: "quote"; text: string; serif?: boolean }
+  | { type: "quote"; text: string }
   | { type: "divider" }
   | ({ type: "figure" } & Figure)
   | { type: "figureRow"; figures: Figure[] }

@@ -42,7 +42,7 @@ export const case1: CaseStudy = {
           images: [
             {
               src: "/images/portfolio/case1-form.png",
-              alt: "Formulário online usado antes para registrar as metas",
+              alt: "Formulário online com perguntas sobre centro de distribuição, matrícula e planejamento, fora do aplicativo de vendas.",
               width: 518,
               height: 364,
             },
@@ -86,7 +86,7 @@ Além do preenchimento realizado pelos vendedores, o fluxo também precisava con
               images: [
                 {
                   src: "/images/portfolio/case1-flow.png",
-                  alt: "Fluxo do início do dia ao formulário, com ramificação para vendedor, supervisor e gestor",
+                  alt: "Do início do dia, todos passam pelo formulário externo. O fluxo se divide entre vendedor, supervisor e gestor e termina no início das visitas.",
                   width: 1917,
                   height: 1389,
                 },
@@ -97,7 +97,7 @@ Além do preenchimento realizado pelos vendedores, o fluxo também precisava con
               images: [
                 {
                   src: "/images/portfolio/case1-profiles.png",
-                  alt: "Cartões dos perfis vendedor, supervisor e gestor",
+                  alt: "Vendedor acompanha metas e rota, supervisor acompanha metas e equipe, e gestor acompanha metas gerais.",
                   width: 2594,
                   height: 1137,
                 },
@@ -179,7 +179,7 @@ A partir disso, foram desenvolvidos fluxos e wireframes de baixa fidelidade **pa
           images: [
             {
               src: "/images/portfolio/case1-sketches.png",
-              alt: "Três telas do planejamento desenhadas à mão",
+              alt: "Três telas à mão, em sequência: informar quantidade de clientes, escolher indicadores e definir o compromisso de cada um.",
               width: 700,
               height: 379,
             },
@@ -193,7 +193,7 @@ A partir disso, foram desenvolvidos fluxos e wireframes de baixa fidelidade **pa
           images: [
             {
               src: "/images/portfolio/case1-wireframe.png",
-              alt: "Cinco wireframes do planejamento em tons de cinza",
+              alt: "Cinco telas em cinza: preenchimento das metas em duas etapas de rolagem, confirmação do planejamento, justificativa e confirmação da justificativa.",
               width: 2963,
               height: 1236,
             },
@@ -231,7 +231,7 @@ Além dos caminhos principais, o protótipo também contemplou cenários alterna
           images: [
             {
               src: "/images/portfolio/case1-prototype-1.png",
-              alt: "Quatro telas finais: metas do dia, indicadores, conclusão e seleção",
+              alt: "Quatro telas do aplicativo: metas do dia com resumo de clientes, compromisso por indicador, planejamento concluído e lista para escolher seis indicadores.",
               width: 3396,
               height: 1622,
             },
@@ -243,7 +243,7 @@ Além dos caminhos principais, o protótipo também contemplou cenários alterna
           images: [
             {
               src: "/images/portfolio/case1-prototype-2.png",
-              alt: "Quatro telas finais: seleção de indicadores e justificativa de não preenchimento",
+              alt: "Quatro telas do aplicativo: seis indicadores selecionados, justificativa por motivo pronto, justificativa em texto livre e confirmação do registro.",
               width: 3396,
               height: 1622,
             },
@@ -273,7 +273,6 @@ O resultado foi uma experiência mais conectada à rotina operacional dos usuár
         {
           type: "quote",
           text: "Mais do que transformar um formulário em interface mobile, o desafio esteve em integrar comportamento, contexto operacional e regras de negócio dentro de uma experiência rápida e compatível com a rotina dos usuários.",
-          serif: true,
         },
         {
           type: "text",

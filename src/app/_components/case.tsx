@@ -96,7 +96,7 @@ function BlockView({ block }: { block: Block }) {
       return <RichText className={styles.callout} text={block.text} />;
     case "quote":
       return (
-        <blockquote className={cx(styles.quote, block.serif && styles.serif)}>
+        <blockquote className={styles.quote}>
           {block.text}
         </blockquote>
       );
