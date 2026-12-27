@@ -90,7 +90,7 @@ export function HomePage() {
       <SiteNav />
       <section className="homeHero" aria-label="Apresentação">
         <div className="heroCopy">
-          <h1>Transformando sistemas complexos em experiências simples</h1>
+          <h1>Transformando sistemas complexos em <span>experiências simples</span></h1>
           <p>
             Product Designer com mais de 5 anos de experiência em
             produtos digitais, atuando na construção de fluxos mais intuitivos,
