@@ -232,7 +232,13 @@ export function CasePage({ caseStudy }: { caseStudy: CaseStudy }) {
             />
           </CoverTransition>
         )}
-        {hero.prototype && (
+        {hero.prototype === "pending" && (
+          <div className={styles.pending}>
+            <p className={styles.resultLabel}>PROTÓTIPO NAVEGÁVEL</p>
+            <p>Em breve</p>
+          </div>
+        )}
+        {hero.prototype && hero.prototype !== "pending" && (
           <iframe
             src={hero.prototype}
             title={`Protótipo no Figma: ${plainTitle}`}

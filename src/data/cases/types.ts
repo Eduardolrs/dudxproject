@@ -55,6 +55,7 @@ export type CaseStudy = {
   meta: { label: string; value: string }[];
   /** Resultado em destaque, logo abaixo do cabeçalho. */
   result: { value: string; detail: string };
+  /** prototype: link de incorporação, ou "pending" para reservar o espaço. */
   hero: { image?: PortfolioImage; prototype?: string; caption?: string };
   sections: { divider?: boolean; blocks: Block[] }[];
 };
