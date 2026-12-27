@@ -828,7 +828,7 @@ figcaption {
     line-height: 1.4;
   }
   .portfolioHome .projectsBand { padding: 20px; }
-  .portfolioHome .projectThumb { aspect-ratio: 1; height: 348px; }
+  .portfolioHome .projectThumb { aspect-ratio: 1; height: auto; }
   .portfolioHome .projectsInner { width: 100%; }
   .portfolioHome .projectsBand h2 { width: 100%; }
   .portfolioHome .projectGrid {
@@ -844,6 +844,7 @@ figcaption {
   .portfolioHome .homeHeroInner { width: 100%; }
   .portfolioHome .heroCopy { width: 100%; }
   .portfolioHome .heroCopy h1 { font-size: 46px; }
+  .portfolioHome .heroCopy h1 span { font-size: 40px; }
   .portfolioHome .heroCopy p { font-size: 18px; }
   .portfolioHome .projectsBand { padding: 20px; }
 }
