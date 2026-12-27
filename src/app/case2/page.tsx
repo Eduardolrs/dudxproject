@@ -1,6 +1,12 @@
-import { CasePage } from "../_components/portfolio";
-import { caseStudies } from "@/data/portfolio";
+import type { Metadata } from "next";
+import { CasePage } from "../_components/case";
+import { case2 } from "@/data/cases/case2";
+
+export const metadata: Metadata = {
+  title: "Painel de Gestão de Pricing e Margens | Eduardo Ramalho",
+  description: case2.summary,
+};
 
 export default function Page() {
-  return <CasePage caseStudy={caseStudies.case2} />;
+  return <CasePage caseStudy={case2} />;
 }

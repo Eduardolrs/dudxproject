@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@fontsource/dm-mono": "^6.0.0",
+    "@fontsource/fraunces": "^6.0.1",
     "@fontsource/mohave": "^6.0.0",
     "@fontsource/montserrat": "^6.0.1",
     "@fontsource/open-sans": "^6.0.1",

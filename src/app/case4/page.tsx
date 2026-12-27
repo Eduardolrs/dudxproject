@@ -1,6 +1,12 @@
-import { CasePage } from "../_components/portfolio";
-import { caseStudies } from "@/data/portfolio";
+import type { Metadata } from "next";
+import { CasePage } from "../_components/case";
+import { case4 } from "@/data/cases/case4";
+
+export const metadata: Metadata = {
+  title: "Otimização do Fluxo de Candidatura | Eduardo Ramalho",
+  description: case4.summary,
+};
 
 export default function Page() {
-  return <CasePage caseStudy={caseStudies.case4} />;
+  return <CasePage caseStudy={case4} />;
 }

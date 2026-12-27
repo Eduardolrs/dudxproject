@@ -1,6 +1,12 @@
-import { CasePage } from "../_components/portfolio";
-import { caseStudies } from "@/data/portfolio";
+import type { Metadata } from "next";
+import { CasePage } from "../_components/case";
+import { case3 } from "@/data/cases/case3";
+
+export const metadata: Metadata = {
+  title: "Redesign da Vitrine de Vagas | Eduardo Ramalho",
+  description: case3.summary,
+};
 
 export default function Page() {
-  return <CasePage caseStudy={caseStudies.case3} />;
+  return <CasePage caseStudy={case3} />;
 }
