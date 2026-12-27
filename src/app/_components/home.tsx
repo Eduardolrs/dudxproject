@@ -85,7 +85,13 @@ export function HomePage() {
             </dl>
             <div className={styles.contact}>
               <p>Vamos conversar?</p>
-              <a href={`mailto:${profileLinks.email}`}>{profileLinks.email}</a>
+              <a
+                href={`mailto:${profileLinks.email}`}
+                data-track="E-mail"
+                data-track-place="sobre"
+              >
+                {profileLinks.email}
+              </a>
             </div>
           </div>
         </div>

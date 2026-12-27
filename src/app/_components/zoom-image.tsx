@@ -4,6 +4,7 @@
 import Image from "next/image";
 import { useRef, useState } from "react";
 import type { PortfolioImage } from "@/data/portfolio";
+import { track } from "@/lib/analytics";
 import styles from "./zoom-image.module.css";
 
 /** Imagem que abre em tela cheia. Lá, um clique alterna entre caber na tela e ampliar. */
@@ -24,6 +25,7 @@ export function ZoomImage({
     setZoomed(false);
     setOpen(true);
     dialog.current?.showModal();
+    track("Ampliou imagem", { imagem: image.src.split("/").pop() ?? "" });
   };
 
   return (

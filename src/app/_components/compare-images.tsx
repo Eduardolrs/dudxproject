@@ -1,8 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import { useState, type CSSProperties, type PointerEvent } from "react";
+import { useRef, useState, type CSSProperties, type PointerEvent } from "react";
 import type { PortfolioImage } from "@/data/portfolio";
+import { track } from "@/lib/analytics";
 import styles from "./compare-images.module.css";
 
 /** Antes e depois sobrepostos, com uma divisória que se arrasta. */
@@ -14,11 +15,18 @@ export function CompareImages({
   after: PortfolioImage;
 }) {
   const [position, setPosition] = useState(50);
+  const used = useRef(false);
+
+  const move = (value: number) => {
+    setPosition(value);
+    if (!used.current) track("Usou o antes e depois");
+    used.current = true;
+  };
 
   const follow = (event: PointerEvent<HTMLDivElement>) => {
     const box = event.currentTarget.getBoundingClientRect();
     const ratio = ((event.clientX - box.left) / box.width) * 100;
-    setPosition(Math.round(Math.min(Math.max(ratio, 0), 100)));
+    move(Math.round(Math.min(Math.max(ratio, 0), 100)));
   };
 
   return (
@@ -62,7 +70,7 @@ export function CompareImages({
           value={position}
           aria-label="Comparar antes e depois"
           aria-valuetext={`${position}% antes, ${100 - position}% depois`}
-          onChange={(event) => setPosition(Number(event.target.value))}
+          onChange={(event) => move(Number(event.target.value))}
         />
         <div className={styles.divider} aria-hidden="true">
           <span className={styles.handle}>
