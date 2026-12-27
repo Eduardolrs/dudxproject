@@ -47,7 +47,7 @@ export type Block =
 export type CaseStudy = {
   slug: string;
   title: string;
-  /** Título alternativo para telas menores que 1200px. */
+  /** Título alternativo para telas menores que 700px. */
   phoneTitle?: string;
   summary: string;
   meta: { label: string; value: string }[];
