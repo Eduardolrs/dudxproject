@@ -712,7 +712,10 @@ figcaption {
 .portfolioSite:not(.caseSite) .navActions { gap: 18px; }
 .portfolioSite:not(.caseSite) .navLink { font-size: 8px; }
 .portfolioSite:not(.caseSite) .homeHero {
+  width: 100%;
+  max-width: 1200px;
   min-height: 272px;
+  margin: 0 auto;
   padding: 36px 20px;
   gap: 20px;
   background: #e6f1f7;
@@ -745,21 +748,24 @@ figcaption {
   border-radius: 0;
 }
 .portfolioSite:not(.caseSite) .projectsBand {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
   min-height: 645px;
   padding: 30px 20px 34px;
   gap: 12px;
   background: #eff5f9;
 }
-.portfolioSite:not(.caseSite) .projectsBand h2 {
-  width: 520px;
+ .portfolioSite:not(.caseSite) .projectsBand h2 {
+  width: min(100%, 1200px);
   font-size: 24px;
   font-weight: 500;
   line-height: 1.1;
   letter-spacing: 0;
 }
-.portfolioSite:not(.caseSite) .projectGrid {
+ .portfolioSite:not(.caseSite) .projectGrid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  width: 522px;
+  width: min(100%, 1200px);
   gap: 28px 22px;
 }
 .portfolioSite:not(.caseSite) .projectCard { gap: 9px; overflow: visible; }
@@ -784,12 +790,15 @@ figcaption {
   text-wrap: initial;
 }
 .portfolioSite:not(.caseSite) .siteFooter {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
   min-height: 135px;
   padding: 28px 20px;
   border-top: 0;
 }
-.portfolioSite:not(.caseSite) .footerInner {
-  width: 522px;
+ .portfolioSite:not(.caseSite) .footerInner {
+  width: min(100%, 1200px);
   gap: 30px;
   align-items: center;
 }
@@ -823,8 +832,8 @@ figcaption {
     width: 220px;
   }
   .portfolioSite:not(.caseSite) .projectsBand { padding: 30px 20px 34px; }
-  .portfolioSite:not(.caseSite) .projectsBand h2,
-  .portfolioSite:not(.caseSite) .projectGrid { width: 522px; }
+   .portfolioSite:not(.caseSite) .projectsBand h2,
+  .portfolioSite:not(.caseSite) .projectGrid { width: min(100%, 1200px); }
   .portfolioSite:not(.caseSite) .projectGrid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -835,7 +844,7 @@ figcaption {
   .portfolioSite:not(.caseSite) .siteFooter { min-height: 135px; }
   .portfolioSite:not(.caseSite) .footerInner {
     flex-direction: row;
-    width: 522px;
+    width: min(100%, 1200px);
     align-items: center;
     gap: 30px;
   }
