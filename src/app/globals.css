@@ -713,22 +713,30 @@ figcaption {
 .portfolioSite:not(.caseSite) .navLink { font-size: 8px; }
 .portfolioSite:not(.caseSite) .homeHero {
   width: 100%;
-  max-width: 1200px;
+  max-width: none;
   min-height: 272px;
-  margin: 0 auto;
+  margin: 0;
   padding: 36px 20px;
   gap: 20px;
   background: #e6f1f7;
 }
+.portfolioSite:not(.caseSite) .homeHeroInner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  width: min(calc(100% - 48px), 1200px);
+  margin: 0 auto;
+}
 .portfolioSite:not(.caseSite) .heroCopy {
-  flex: 0 0 255px;
-  width: 255px;
+  flex: 0 0 390px;
+  width: 390px;
   gap: 9px;
 }
 .portfolioSite:not(.caseSite) .heroCopy h1 {
   font-family: "Mohave", sans-serif;
-  max-width: 255px;
-  font-size: 27px;
+  max-width: 390px;
+  font-size: 40px;
   font-weight: 700;
   line-height: 1.04;
   letter-spacing: 0;
@@ -743,21 +751,25 @@ figcaption {
   letter-spacing: 0;
 }
 .portfolioSite:not(.caseSite) .heroPortrait {
-  flex: 0 0 220px;
-  width: 220px;
+  flex: 0 0 320px;
+  width: 320px;
   border-radius: 0;
 }
 .portfolioSite:not(.caseSite) .projectsBand {
   width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
+  max-width: none;
+  margin: 0;
   min-height: 645px;
   padding: 30px 20px 34px;
   gap: 12px;
   background: #eff5f9;
 }
- .portfolioSite:not(.caseSite) .projectsBand h2 {
-  width: min(100%, 1200px);
+ .portfolioSite:not(.caseSite) .projectsInner {
+  width: min(calc(100% - 48px), 1200px);
+  margin: 0 auto;
+}
+.portfolioSite:not(.caseSite) .projectsBand h2 {
+  width: 100%;
   font-size: 24px;
   font-weight: 500;
   line-height: 1.1;
@@ -765,8 +777,8 @@ figcaption {
 }
  .portfolioSite:not(.caseSite) .projectGrid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  width: min(100%, 1200px);
-  gap: 28px 22px;
+  width: 100%;
+  gap: 32px;
 }
 .portfolioSite:not(.caseSite) .projectCard { gap: 9px; overflow: visible; }
 .portfolioSite:not(.caseSite) .projectThumb {
@@ -791,14 +803,14 @@ figcaption {
 }
 .portfolioSite:not(.caseSite) .siteFooter {
   width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
+  max-width: none;
+  margin: 0;
   min-height: 135px;
   padding: 28px 20px;
   border-top: 0;
 }
- .portfolioSite:not(.caseSite) .footerInner {
-  width: min(100%, 1200px);
+.portfolioSite:not(.caseSite) .footerInner {
+  width: min(calc(100% - 48px), 1200px);
   gap: 30px;
   align-items: center;
 }
@@ -820,20 +832,22 @@ figcaption {
   }
   .portfolioSite:not(.caseSite) .heroCopy {
     order: 0;
-    flex: 0 1 255px;
-    width: 255px;
+    flex: 0 1 390px;
+    width: 390px;
     gap: 9px;
   }
-  .portfolioSite:not(.caseSite) .heroCopy h1 { font-size: 27px; line-height: 1.04; }
+  .portfolioSite:not(.caseSite) .heroCopy h1 { font-size: 40px; line-height: 1.04; }
   .portfolioSite:not(.caseSite) .heroCopy p { font-size: 10px; line-height: 1.45; }
   .portfolioSite:not(.caseSite) .heroPortrait {
     order: 0;
-    flex: 0 1 220px;
-    width: 220px;
+    flex: 0 1 320px;
+    width: 320px;
   }
   .portfolioSite:not(.caseSite) .projectsBand { padding: 30px 20px 34px; }
-   .portfolioSite:not(.caseSite) .projectsBand h2,
-  .portfolioSite:not(.caseSite) .projectGrid { width: min(100%, 1200px); }
+   .portfolioSite:not(.caseSite) .projectsInner { width: min(calc(100% - 48px), 1200px); }
+  .portfolioSite:not(.caseSite) .projectsInner,
+  .portfolioSite:not(.caseSite) .projectsBand h2,
+  .portfolioSite:not(.caseSite) .projectGrid { width: 100%; }
   .portfolioSite:not(.caseSite) .projectGrid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -844,7 +858,7 @@ figcaption {
   .portfolioSite:not(.caseSite) .siteFooter { min-height: 135px; }
   .portfolioSite:not(.caseSite) .footerInner {
     flex-direction: row;
-    width: min(100%, 1200px);
+    width: min(calc(100% - 48px), 1200px);
     align-items: center;
     gap: 30px;
   }
@@ -862,6 +876,10 @@ figcaption {
     flex-direction: column;
     padding: 30px 20px;
     gap: 14px;
+  }
+  .portfolioSite:not(.caseSite) .homeHeroInner {
+    flex-direction: column;
+    width: min(calc(100% - 40px), 1200px);
   }
   .portfolioSite:not(.caseSite) .heroCopy {
     order: 2;
