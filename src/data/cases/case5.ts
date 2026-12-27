@@ -35,9 +35,8 @@ export const case5: CaseStudy = {
     detail: "Lançado em dezembro de 2026. Uma operação sem volta, que dependia de suporte, virou um fluxo guiado em três etapas.",
   },
   hero: {
-    // Quando o protótipo estiver pronto, troque "pending" pelo link de
-    // incorporação do Figma (https://embed.figma.com/proto/...).
-    prototype: "pending",
+    prototype: "https://embed.figma.com/proto/ldLz3V6EOdYp87jw4tCueh/Migra%C3%A7%C3%A3o?node-id=112-8656&viewport=1327%2C1352%2C0.22&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=112%3A5955&page-id=0%3A1&embed-host=share",
+    prototypeHeight: 450,
     caption: "Painel administrativo - fluxo de migração de ano letivo",
   },
   sections: [
@@ -75,9 +74,9 @@ Meu trabalho foi investigar o que travava essa jornada e redesenhar o fluxo, da 
               detail: "Atendimento, coordenação e acompanhamento das escolas",
             },
             {
-              value: "27",
+              value: "127",
               label: "Chamados analisados",
-              detail: "Contatos sobre migração no 1º semestre de 2026",
+              detail: "Central de relacionamento ao cliente, 1º semestre de 2026",
             },
             {
               value: "14",
@@ -97,11 +96,10 @@ O que mais se repetiu:
 — As turmas do próximo ano nem sempre estão definidas na hora de migrar;
 — O processo é visto como complexo, com cliques demais e pouca clareza.`,
         },
-        { type: "divider" },
         { type: "subheading", text: "O que os chamados mostraram" },
         {
           type: "text",
-          text: "Classifiquei os chamados pelos mesmos cinco momentos. Dos 22 que tinham informação suficiente, **15 aconteciam antes da migração em si**, nas fases de preparar e entender. A escola não travava só na tela: muitas vezes, nem sabia que precisava chegar até ela.",
+          text: "Analisei 127 chamados da central de relacionamento ao cliente. Ao detalhar os casos pelos mesmos cinco momentos, percebi que **a maioria acontecia antes da migração em si**, nas fases de preparar e entender. A escola não travava só na tela: muitas vezes, nem sabia que precisava chegar até ela.",
         },
         { type: "divider" },
         { type: "subheading", text: "Jornada do gestor" },

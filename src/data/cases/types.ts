@@ -63,6 +63,12 @@ export type CaseStudy = {
   /** Resultado em destaque, logo abaixo do cabeçalho. */
   result: { value: string; detail: string };
   /** prototype: link de incorporação, ou "pending" para reservar o espaço. */
-  hero: { image?: PortfolioImage; prototype?: string; caption?: string };
+  hero: {
+    image?: PortfolioImage;
+    prototype?: string;
+    /** Altura do protótipo em px (padrão: 400). */
+    prototypeHeight?: number;
+    caption?: string;
+  };
   sections: { divider?: boolean; blocks: Block[] }[];
 };

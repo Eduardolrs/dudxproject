@@ -272,6 +272,7 @@ export function CasePage({ caseStudy }: { caseStudy: CaseStudy }) {
           <iframe
             src={hero.prototype}
             title={`Protótipo no Figma: ${plainTitle}`}
+            style={{ height: hero.prototypeHeight }}
             allowFullScreen
           />
         )}
