@@ -2,15 +2,15 @@ import type { CaseStudy, Figure } from "./types";
 
 const screen = (
   name: string,
+  width: number,
   height: number,
   alt: string,
   caption: string,
-  width = 714,
 ): { type: "figure" } & Figure => ({
   type: "figure",
   images: [
     {
-      src: `/images/portfolio/migracao-de-ano-letivo-${name}.png`,
+      src: `/images/portfolio/migracao-de-ano-letivo-tela-${name}.png`,
       alt,
       width,
       height,
@@ -35,7 +35,7 @@ export const case5: CaseStudy = {
     detail: "Lançado em dezembro de 2026. Uma operação sem volta, que dependia de suporte, virou um fluxo guiado em três etapas.",
   },
   hero: {
-    prototype: "https://embed.figma.com/proto/ldLz3V6EOdYp87jw4tCueh/Migra%C3%A7%C3%A3o?node-id=112-8656&viewport=1327%2C1352%2C0.22&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=112%3A5955&page-id=0%3A1&embed-host=share",
+    prototype: "https://embed.figma.com/proto/ldLz3V6EOdYp87jw4tCueh/Migra%C3%A7%C3%A3o?node-id=112-8656&viewport=1327%2C1352%2C0.22&scaling=scale-down&content-scaling=fixed&starting-point-node-id=112%3A5955&page-id=0%3A1&embed-host=share",
     prototypeHeight: 450,
     caption: "Painel administrativo - fluxo de migração de ano letivo",
   },
@@ -219,29 +219,29 @@ Para apoiar essa conversa, montei uma tabela de dependências. Ela reúne 14 sit
           type: "text",
           text: "“Ativar contrato” deu lugar a “Ativar novo ano letivo”. A consequência aparece antes do botão, em linguagem direta, e a ação só é liberada depois que a pessoa confirma que está ciente.",
         },
-        screen("ativar", 284, "Cartão É hora de ativar o novo ano letivo, com a confirmação de ciência marcada e o botão Ativar novo ano letivo liberado.", "Ativação do novo ano letivo, com confirmação de ciência"),
+        screen("ativar", 1118, 627, "Ilustração de uma gestora com um livro, o título É hora de ativar o novo ano letivo, a confirmação de ciência marcada e o botão Ativar novo ano letivo liberado.", "Ativação do novo ano letivo, com confirmação de ciência"),
         { type: "divider" },
         { type: "subheading", text: "Uma etapa educacional por vez" },
         {
           type: "text",
           text: "A migração de estudantes foi dividida por etapa educacional. Cada uma mostra o total de turmas e estudantes e o próprio status, então a escola escolhe por onde começar e acompanha o que falta.",
         },
-        screen("etapas", 336, "Três passos à esquerda e a lista de etapas educacionais, da Educação infantil ao Extracurricular, todas com o status A fazer.", "Etapas educacionais com quantidades e status"),
+        screen("etapas", 1115, 759, "Três passos à esquerda, com Estudantes em andamento. À direita, Educação infantil, Ensino fundamental, Ensino médio e Extracurricular, cada etapa com total de turmas e estudantes e o status A fazer.", "Etapas educacionais com quantidades e status"),
         { type: "divider" },
         { type: "subheading", text: "Organizar as turmas dentro do próprio fluxo" },
         {
           type: "text",
           text: "Antes, quando uma turma se dividia, todos os estudantes iam para uma só e eram separados depois, à mão. Agora dá para abrir a turma, escolher quem segue, definir o destino e **criar uma turma nova sem sair da migração**. Quem ainda não tem destino pode ficar sem turma e ser organizado depois.",
         },
-        screen("estudantes", 574, "Lista de turmas com campo de destino. A primeira está aberta e mostra os estudantes selecionados, com o botão Criar turma acima.", "Seleção de estudantes e turma de destino"),
-        screen("criar-turma", 557, "Janela Criar turma sobre a lista, com os campos nome e etapa mais ano escolar.", "Criação de turma sem sair do fluxo"),
+        screen("estudantes", 1121, 1419, "Lista de turmas do 1º e do 2º ano, cada uma com um campo de destino. A turma 1º Ano A está aberta, com oito estudantes selecionados, e o botão Criar turma aparece acima da lista.", "Seleção de estudantes e turma de destino"),
+        screen("criar-turma", 1800, 1127, "Janela Criar turma aberta sobre a lista de turmas, com os campos nome e etapa mais ano escolar e os botões Cancelar e Criar turma.", "Criação de turma sem sair do fluxo"),
         { type: "divider" },
         { type: "subheading", text: "Conferir antes de seguir" },
         {
           type: "text",
           text: "Ao terminar os estudantes, um resumo mostra quantos já estão em turmas, quantas turmas foram organizadas e quem ficou sem turma, com a indicação de como encontrar essas pessoas. A pendência aparece na hora, e não no meio do ano.",
         },
-        screen("resumo", 318, "Resumo com três números: estudantes sem turma em vermelho, turmas organizadas e estudantes já em turmas em verde.", "Resumo da migração de estudantes"),
+        screen("resumo", 1115, 711, "Resumo da migração: 46 estudantes sem turma, em vermelho com alerta; 35 turmas organizadas e 213 estudantes já em turmas, em verde. Abaixo, uma dica de como encontrar quem está sem turma e o botão Configurar cursos.", "Resumo da migração de estudantes"),
       ],
     },
     {
@@ -257,7 +257,7 @@ Para apoiar essa conversa, montei uma tabela de dependências. Ela reúne 14 sit
 — Resolver divisões e novas turmas durante a migração;
 — Sinalizar estudantes sem turma antes da conclusão.`,
         },
-        screen("conclusao", 579, "Tela final do painel com a mensagem Pronto! Sua escola está pronta para 2027.", "Confirmação de que a escola está pronta para o novo ano", 1012),
+        screen("conclusao", 1115, 375, "Ilustração de uma gestora acenando atrás de uma mesa, com a mensagem Pronto! Sua escola está pronta para 2027 e o aviso de que os materiais do novo ano já podem ser acessados.", "Confirmação de que a escola está pronta para o novo ano"),
         {
           type: "text",
           text: "O fluxo foi lançado em dezembro de 2026 e ainda não há dados de uso. O próximo passo é medir a satisfação com a jornada completa, logo após a conclusão da migração.",

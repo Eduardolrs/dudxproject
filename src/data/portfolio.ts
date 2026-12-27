@@ -29,7 +29,7 @@ export const projects: Project[] = [
     description:
       "Redesign da jornada em que escolas preparam turmas, estudantes e cursos para o novo ano em uma plataforma educacional.",
     thumb: {
-      src: "/images/portfolio/migracao-de-ano-letivo-thumb.png",
+      src: "/images/portfolio/migracao-de-ano-letivo-capa.png",
       alt: "Cartão com ilustração e o título É hora de ativar o novo ano letivo.",
       width: 1551,
       height: 1014,
