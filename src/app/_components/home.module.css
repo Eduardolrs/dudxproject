@@ -274,3 +274,110 @@
     transform: translateY(16px);
   }
 }
+
+/* Sobre */
+
+.about {
+  /* Altura do menu fixo. */
+  scroll-margin-top: 63px;
+  padding: 90px 40px;
+  background: rgb(230, 240, 247);
+  color: var(--ink);
+}
+
+.aboutInner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 72px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.aboutText h2 {
+  margin-bottom: 24px;
+  font-family: Mohave, Arial, sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.aboutText em {
+  color: var(--accent);
+  font-style: normal;
+}
+
+.aboutText p {
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.aboutText p + p {
+  margin-top: 18px;
+}
+
+.aboutFacts {
+  display: grid;
+  gap: 22px;
+  margin-top: 6px;
+}
+
+.aboutFacts dt {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.aboutFacts dt::before {
+  content: "";
+  display: block;
+  width: 22px;
+  height: 2px;
+  margin-bottom: 8px;
+  background: var(--accent);
+}
+
+.aboutFacts dd {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.contact {
+  margin-top: 32px;
+  padding: 18px 20px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.contact p {
+  margin-bottom: 4px;
+  font-family: Mohave, Arial, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.contact a {
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+@media (max-width: 999.98px) {
+  .aboutInner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 699.98px) {
+  .about {
+    padding: 60px 20px;
+  }
+
+  .aboutText p {
+    font-size: 16px;
+  }
+}
