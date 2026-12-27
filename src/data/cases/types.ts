@@ -44,6 +44,13 @@ export type Block =
       items: { value: string; label: string; detail: string }[];
     }
   | { type: "matrix"; columns: { title: string; items: string[] }[] }
+  | {
+      type: "table";
+      caption: string;
+      columns: [string, string, string];
+      /** "blocked" impede a migração; "pending" permite avançar com pendência. */
+      rows: { status: "blocked" | "pending"; reason: string; action: string }[];
+    }
   | { type: "findings"; items: { icon: string; text: string }[] };
 
 export type CaseStudy = {

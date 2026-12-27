@@ -64,11 +64,115 @@ Meu trabalho foi investigar o que travava essa jornada e redesenhar o fluxo, da 
         { type: "heading", text: "Entendendo a migração antes de redesenhar as telas" },
         {
           type: "text",
-          text: `Comecei por entrevistas semiestruturadas com pessoas do atendimento, da coordenação e do acompanhamento das escolas, inclusive na rede pública. Organizei a conversa em cinco momentos: preparar, entender, configurar, migrar e validar.
+          text: "A migração envolve contrato, turmas, estudantes, professores e cursos, com regras próprias para cada um. Antes de pensar em interface, conduzi a pesquisa para entender o processo inteiro: ouvi quem acompanha as escolas, li o que elas relatavam ao suporte e mapeei a jornada do gestor.",
+        },
+        {
+          type: "stats",
+          items: [
+            {
+              value: "5",
+              label: "Pessoas entrevistadas",
+              detail: "Atendimento, coordenação e acompanhamento das escolas",
+            },
+            {
+              value: "27",
+              label: "Chamados analisados",
+              detail: "Contatos sobre migração no 1º semestre de 2026",
+            },
+            {
+              value: "14",
+              label: "Situações de risco",
+              detail: "Bloqueios e pendências mapeados na jornada",
+            },
+          ],
+        },
+        { type: "subheading", text: "Entrevistas semiestruturadas" },
+        {
+          type: "text",
+          text: `Foram quatro conversas, com cinco pessoas que lidam com a migração no dia a dia, inclusive na rede pública. Organizei o roteiro em cinco momentos: preparar, entender, configurar, migrar e validar.
 
-Também analisei os chamados de suporte do primeiro semestre e mapeei a jornada do gestor. O retrato foi consistente: **um processo visto como complexo, com cliques demais e pouca clareza sobre o que estava acontecendo.**
+O que mais se repetiu:
+— A escola depende de alguém para saber que precisa migrar;
+— Existe a expectativa de que tudo seja levado automaticamente;
+— As turmas do próximo ano nem sempre estão definidas na hora de migrar;
+— O processo é visto como complexo, com cliques demais e pouca clareza.`,
+        },
+        { type: "divider" },
+        { type: "subheading", text: "O que os chamados mostraram" },
+        {
+          type: "text",
+          text: "Classifiquei os chamados pelos mesmos cinco momentos. Dos 22 que tinham informação suficiente, **15 aconteciam antes da migração em si**, nas fases de preparar e entender. A escola não travava só na tela: muitas vezes, nem sabia que precisava chegar até ela.",
+        },
+        { type: "divider" },
+        { type: "subheading", text: "Jornada do gestor" },
+        {
+          type: "text",
+          text: "Reuni entrevistas e chamados em uma jornada, com envolvidos, ações, decisões, dúvidas, dores, dependências e oportunidades de cada momento. Ela mostrou onde a escola perdia a confiança e virou a base para priorizar as melhorias.",
+        },
+        {
+          type: "figure",
+          images: [
+            {
+              src: "/images/portfolio/migracao-de-ano-letivo-jornada.png",
+              alt: "Jornada em cinco momentos: preparar, entender, configurar, migrar e validar. Cada um traz objetivo, dúvidas, dores e oportunidades, da falta de aviso no início aos problemas descobertos só com o ano em andamento.",
+              width: 2200,
+              height: 1120,
+            },
+          ],
+          caption: "Jornada do gestor - versão resumida do mapa completo",
+        },
+      ],
+    },
+    {
+      divider: true,
+      blocks: [
+        { type: "heading", text: "Das regras de negócio às dependências do fluxo" },
+        {
+          type: "text",
+          text: `Parte das dificuldades não estava só na interface, mas nas regras por trás dela. Por isso, participei da revisão das regras de negócio da migração, levando para a discussão o que a pesquisa tinha mostrado.
 
-O projeto também passou por testes de usabilidade com gestores escolares, técnicos e consultores educacionais.`,
+Para apoiar essa conversa, montei uma tabela de dependências. Ela reúne 14 situações que atrapalham uma migração e responde, para cada uma: **isso impede a escola de seguir ou pode ficar pendente?** Também descreve como identificar o problema e o que fazer.`,
+        },
+        {
+          type: "table",
+          caption: "Recorte da tabela de dependências",
+          columns: ["Status", "Situação", "Ação recomendada"],
+          rows: [
+            {
+              status: "blocked",
+              reason: "A escola não sabe que precisa migrar",
+              action: "Comunicar a necessidade, o momento e os impactos",
+            },
+            {
+              status: "pending",
+              reason: "A escola não compreende o impacto da migração",
+              action: "Explicar objetivo e consequências antes da execução",
+            },
+            {
+              status: "pending",
+              reason: "As turmas do próximo ano não estão definidas",
+              action: "Permitir começar com a estrutura parcialmente definida",
+            },
+            {
+              status: "pending",
+              reason: "A turma de destino ainda não existe",
+              action: "Permitir criar turmas durante o próprio fluxo",
+            },
+            {
+              status: "pending",
+              reason: "Estudantes permanecem sem turma",
+              action: "Sinalizar quem está sem turma e orientar o vínculo",
+            },
+            {
+              status: "blocked",
+              reason: "A migração foi feita incorretamente",
+              action: "Oferecer recuperação ou orientar o suporte necessário",
+            },
+          ],
+        },
+        {
+          type: "text",
+          text: "Essa separação orientou o desenho: o que era bloqueio precisava ser resolvido ou avisado antes, e o que era pendência não podia travar a escola, só ficar visível. A partir daí, desenhei as telas e o projeto passou por testes de usabilidade com gestores escolares, técnicos e consultores educacionais.",
         },
       ],
     },
