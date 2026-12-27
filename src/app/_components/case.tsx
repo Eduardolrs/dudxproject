@@ -183,7 +183,7 @@ export function CasePage({ caseStudy }: { caseStudy: CaseStudy }) {
         <div className={styles.intro}>
           <h1
             className={cx(
-              caseStudy.phoneTitleFont === "display" && styles.displayTitle,
+              caseStudy.phoneTitleSize === "small" && styles.smallTitle,
             )}
           >
             <span className={cx(phoneTitle && styles.desktopOnly)}>

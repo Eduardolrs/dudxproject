@@ -503,15 +503,8 @@
     padding-bottom: 0;
   }
 
-  .intro h1 {
-    font-family: var(--serif);
-    font-weight: 900;
-  }
-
-  .intro h1.displayTitle {
-    font-family: var(--display);
+  .intro h1.smallTitle {
     font-size: 40px;
-    font-weight: 700;
   }
 
   .desktopOnly {

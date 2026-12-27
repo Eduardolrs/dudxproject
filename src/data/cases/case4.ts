@@ -3,7 +3,7 @@ import type { CaseStudy } from "./types";
 export const case4: CaseStudy = {
   slug: "case4",
   title: "Otimização do **Fluxo de Candidatura**",
-  phoneTitleFont: "display",
+  phoneTitleSize: "small",
   summary: "Reestruturação do fluxo de demonstração de interesse, reduzindo candidaturas desalinhadas e melhorando a qualidade das conexões entre profissionais e empresas de tecnologia.",
   meta: [
     {
