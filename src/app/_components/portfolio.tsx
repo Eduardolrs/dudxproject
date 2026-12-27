@@ -89,6 +89,7 @@ export function HomePage() {
     <main className="portfolioSite" id="inicio">
       <SiteNav />
       <section className="homeHero" aria-label="Apresentação">
+        <div className="homeHeroInner">
         <div className="heroCopy">
           <h1>Transformando sistemas complexos em <span>experiências simples</span></h1>
           <p>
@@ -104,9 +105,11 @@ export function HomePage() {
           width="554"
           height="494"
         />
+        </div>
       </section>
 
       <section className="projectsBand" id="projetos">
+        <div className="projectsInner">
         <h2>Projetos</h2>
         <div className="projectGrid">
           {projects.map((project) => (
@@ -132,6 +135,7 @@ export function HomePage() {
               </div>
             </Link>
           ))}
+        </div>
         </div>
       </section>
       <SiteFooter />
