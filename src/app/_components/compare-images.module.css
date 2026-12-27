@@ -1,0 +1,91 @@
+.compare {
+  width: 100%;
+  padding: 16px 20px 20px;
+  background: rgb(240, 240, 240);
+}
+
+.labels,
+.stage {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.labels {
+  display: flex;
+  justify-content: space-between;
+  color: rgb(12, 65, 153);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.stage {
+  position: relative;
+  cursor: ew-resize;
+  user-select: none;
+  /* No celular: arrastar para os lados compara, para cima e para baixo rola. */
+  touch-action: pan-y;
+}
+
+.stage img {
+  display: block;
+  width: 100%;
+  height: auto;
+  -webkit-touch-callout: none;
+}
+
+.stage .after {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 0 0 var(--position));
+}
+
+/* Usado pelo teclado e por leitores de tela; o mouse e o toque ficam no palco. */
+.range {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--position);
+  width: 2px;
+  margin-left: -1px;
+  background: rgb(12, 65, 153);
+  pointer-events: none;
+}
+
+.handle {
+  position: absolute;
+  top: 58%;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: rgb(12, 65, 153);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(26, 23, 20, 0.25);
+  transform: translate(-50%, -50%);
+}
+
+.handle svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.range:focus-visible + .divider .handle {
+  outline: 3px solid rgb(26, 23, 20);
+  outline-offset: 2px;
+}
