@@ -726,6 +726,7 @@ figcaption {
 }
 .portfolioHome .heroCopy h1 {
   max-width: 100%;
+  color: #1a1714;
   font-family: "Mohave", sans-serif;
   font-size: 46px;
   font-weight: 700;
@@ -733,6 +734,7 @@ figcaption {
   letter-spacing: 0;
   text-wrap: initial;
 }
+.portfolioHome .heroCopy h1 span { color: #c85a2a; }
 .portfolioHome .heroCopy p {
   font-family: "Open Sans", sans-serif;
   font-size: 18px;
@@ -760,6 +762,7 @@ figcaption {
 }
 .portfolioHome .projectsBand h2 {
   width: 946px;
+  color: #262626;
   font-family: "Mohave", sans-serif;
   font-size: 40px;
   font-weight: 500;
@@ -773,8 +776,8 @@ figcaption {
 }
 .portfolioHome .projectCard { gap: 20px; }
 .portfolioHome .projectThumb {
-  aspect-ratio: 1;
-  height: auto;
+  aspect-ratio: 1.49;
+  height: 196.5px;
   border-radius: 0;
 }
 .portfolioHome .projectThumb img { border-radius: 0; }
@@ -825,6 +828,7 @@ figcaption {
     line-height: 1.4;
   }
   .portfolioHome .projectsBand { padding: 20px; }
+  .portfolioHome .projectThumb { aspect-ratio: 1; height: 348px; }
   .portfolioHome .projectsInner { width: 100%; }
   .portfolioHome .projectsBand h2 { width: 100%; }
   .portfolioHome .projectGrid {
