@@ -278,6 +278,8 @@
 /* Sobre */
 
 .about {
+  /* Altura do menu fixo. */
+  scroll-margin-top: 63px;
   padding: 90px 40px;
   background: rgb(230, 240, 247);
   color: var(--ink);

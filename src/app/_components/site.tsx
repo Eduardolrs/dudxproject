@@ -45,6 +45,7 @@ export function SiteNav({ fixed = false }: { fixed?: boolean }) {
         EDUARDO RAMALHO.
       </Link>
       <div className={styles.navLinks}>
+        <Link href="/#sobre">Sobre</Link>
         <ExternalLink href={profileLinks.linkedin}>Linkedin</ExternalLink>
         <ExternalLink href={profileLinks.resume}>Currículo</ExternalLink>
       </div>
