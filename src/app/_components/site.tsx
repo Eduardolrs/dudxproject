@@ -20,14 +20,26 @@ import styles from "./site.module.css";
 function ExternalLink({
   className,
   href,
+  event,
+  place,
   children,
 }: {
   className?: string;
   href: string;
+  /** Nome do evento nas métricas. */
+  event: string;
+  place: string;
   children: React.ReactNode;
 }) {
   return (
-    <a className={className} href={href} rel="noreferrer" target="_blank">
+    <a
+      className={className}
+      href={href}
+      rel="noreferrer"
+      target="_blank"
+      data-track={event}
+      data-track-place={place}
+    >
       {children}
     </a>
   );
@@ -45,9 +57,21 @@ export function SiteNav({ fixed = false }: { fixed?: boolean }) {
         EDUARDO RAMALHO.
       </Link>
       <div className={styles.navLinks}>
-        <Link href="/#sobre">Sobre</Link>
-        <ExternalLink href={profileLinks.linkedin}>Linkedin</ExternalLink>
-        <ExternalLink href={profileLinks.resume}>Currículo</ExternalLink>
+        <Link href="/#sobre" data-track="Sobre">Sobre</Link>
+        <ExternalLink
+          href={profileLinks.linkedin}
+          event="Linkedin"
+          place="menu"
+        >
+          Linkedin
+        </ExternalLink>
+        <ExternalLink
+          href={profileLinks.resume}
+          event="Currículo"
+          place="menu"
+        >
+          Currículo
+        </ExternalLink>
       </div>
     </nav>
   );
@@ -59,12 +83,36 @@ export function SiteFooter() {
       <div className={styles.footerInner}>
         <div className={styles.footerIntro}>
           <p>EDUARDO RAMALHO.</p>
-          <a href={`mailto:${profileLinks.email}`}>{profileLinks.email}</a>
+          <a
+            href={`mailto:${profileLinks.email}`}
+            data-track="E-mail"
+            data-track-place="rodapé"
+          >
+            {profileLinks.email}
+          </a>
         </div>
         <div className={styles.footerLinks}>
-          <ExternalLink href={profileLinks.linkedin}>Linkedin</ExternalLink>
-          <ExternalLink href={profileLinks.resume}>Currículo</ExternalLink>
-          <ExternalLink href={profileLinks.behance}>Behance</ExternalLink>
+          <ExternalLink
+            href={profileLinks.linkedin}
+            event="Linkedin"
+            place="rodapé"
+          >
+            Linkedin
+          </ExternalLink>
+          <ExternalLink
+            href={profileLinks.resume}
+            event="Currículo"
+            place="rodapé"
+          >
+            Currículo
+          </ExternalLink>
+          <ExternalLink
+            href={profileLinks.behance}
+            event="Behance"
+            place="rodapé"
+          >
+            Behance
+          </ExternalLink>
         </div>
       </div>
     </footer>

@@ -256,7 +256,7 @@ export function CasePage({ caseStudy }: { caseStudy: CaseStudy }) {
       ))}
 
       <nav className={styles.next} aria-label="Próximo projeto">
-        <Link href={`/${next.slug}`}>
+        <Link href={`/${next.slug}`} data-track="Próximo projeto">
           <CoverTransition slug={next.slug}>
             <div className={styles.nextCover}>
               <Image

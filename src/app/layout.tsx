@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "./_components/analytics";
 import { IntroGate } from "./_components/intro-gate";
 import "./globals.css";
 
@@ -35,6 +36,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col">
         <IntroGate />
         {children}
+        <Analytics />
       </body>
     </html>
   );
