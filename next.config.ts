@@ -10,6 +10,8 @@ const nextConfig: NextConfig = {
       { source: "/case4", destination: "/fluxo-de-candidatura", permanent: true },
     ];
   },
+  // Transição entre páginas (ver page-transition.tsx).
+  experimental: { viewTransition: true },
   images: { qualities: [75, 85] },
 };
 

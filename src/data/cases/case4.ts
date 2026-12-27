@@ -276,11 +276,18 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
         },
         {
           type: "figure",
+          compare: true,
           images: [
             {
-              src: "/images/portfolio/fluxo-de-candidatura-login.jpg",
-              alt: "Antes, botão claro de baixo contraste e link de cadastro quase invisível. Depois, botão azul-escuro e a opção Cadastrar grátis em destaque.",
-              width: 1409,
+              src: "/images/portfolio/fluxo-de-candidatura-login-antes.jpg",
+              alt: "Antes: textos em cinza-claro, botão Entrar de baixo contraste e link de cadastro quase invisível, fora do cartão.",
+              width: 596,
+              height: 667,
+            },
+            {
+              src: "/images/portfolio/fluxo-de-candidatura-login-depois.jpg",
+              alt: "Depois: textos escuros, botão Entrar azul-escuro e a opção Cadastrar grátis em destaque, dentro do cartão.",
+              width: 596,
               height: 667,
             },
           ],

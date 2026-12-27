@@ -17,6 +17,8 @@ export type Figure = {
   /** Moldura com cantos de 20px. */
   rounded?: boolean;
   tone?: "sand";
+  /** Sobrepõe as duas imagens (antes e depois) com uma divisória arrastável. */
+  compare?: true;
 };
 
 export type Card = { label?: string; title?: string; body: string };

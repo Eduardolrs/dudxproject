@@ -14,6 +14,7 @@ import "@fontsource/open-sans/latin-800.css";
 import "inter-ui/inter-variable-latin.css";
 import Link from "next/link";
 import { profileLinks } from "@/data/portfolio";
+import { PageTransition } from "./page-transition";
 import styles from "./site.module.css";
 
 function ExternalLink({
@@ -34,7 +35,12 @@ function ExternalLink({
 
 export function SiteNav({ fixed = false }: { fixed?: boolean }) {
   return (
-    <nav className={fixed ? `${styles.nav} ${styles.navFixed}` : styles.nav} aria-label="Navegação principal">
+    <nav
+      className={fixed ? `${styles.nav} ${styles.navFixed}` : styles.nav}
+      // Nome usado em globals.css; em CSS Modules ele seria alterado.
+      style={{ viewTransitionName: "site-nav" }}
+      aria-label="Navegação principal"
+    >
       <Link className={styles.navBrand} href="/">
         EDUARDO RAMALHO.
       </Link>
@@ -74,10 +80,12 @@ export function Site({
   className?: string;
 }) {
   return (
-    <div className={`${styles.site} ${className}`}>
-      <SiteNav fixed={fixedNav} />
-      <main>{children}</main>
-      <SiteFooter />
-    </div>
+    <PageTransition>
+      <div className={`${styles.site} ${className}`}>
+        <SiteNav fixed={fixedNav} />
+        <main>{children}</main>
+        <SiteFooter />
+      </div>
+    </PageTransition>
   );
 }

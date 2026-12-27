@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { projects } from "@/data/portfolio";
 import type { Block, CaseStudy, Figure } from "@/data/cases/types";
+import { CompareImages } from "./compare-images";
+import { CoverTransition } from "./page-transition";
 import { ReadingProgress } from "./reading-progress";
 import { Site } from "./site";
 import { ZoomImage } from "./zoom-image";
@@ -61,14 +63,18 @@ function FigureBox({ figure }: { figure: Figure }) {
       )}
     >
       <div className={styles.images}>
-        {figure.images.map((image) => (
-          <ZoomImage
-            image={image}
-            key={image.src}
-            radius={figure.radius}
-            shadow={figure.shadow}
-          />
-        ))}
+        {figure.compare ? (
+          <CompareImages before={figure.images[0]} after={figure.images[1]} />
+        ) : (
+          figure.images.map((image) => (
+            <ZoomImage
+              image={image}
+              key={image.src}
+              radius={figure.radius}
+              shadow={figure.shadow}
+            />
+          ))
+        )}
       </div>
       <figcaption className={styles.caption}>{figure.caption}</figcaption>
     </figure>
@@ -212,17 +218,19 @@ export function CasePage({ caseStudy }: { caseStudy: CaseStudy }) {
 
       <figure className={styles.hero}>
         {hero.image && (
-          <Image
-            className={styles.shadow}
-            preload
-            quality={85}
-            sizes="(max-width: 699px) 160vw, 783px"
-            src={hero.image.src}
-            alt={hero.image.alt}
-            width={hero.image.width}
-            height={hero.image.height}
-            style={{ objectPosition: hero.image.position }}
-          />
+          <CoverTransition slug={caseStudy.slug}>
+            <Image
+              className={styles.shadow}
+              preload
+              quality={85}
+              sizes="(max-width: 699px) 160vw, 783px"
+              src={hero.image.src}
+              alt={hero.image.alt}
+              width={hero.image.width}
+              height={hero.image.height}
+              style={{ objectPosition: hero.image.position }}
+            />
+          </CoverTransition>
         )}
         {hero.prototype && (
           <iframe
@@ -249,17 +257,19 @@ export function CasePage({ caseStudy }: { caseStudy: CaseStudy }) {
 
       <nav className={styles.next} aria-label="Próximo projeto">
         <Link href={`/${next.slug}`}>
-          <div className={styles.nextCover}>
-            <Image
-              src={next.thumb.src}
-              alt=""
-              width={next.thumb.width}
-              height={next.thumb.height}
-              quality={85}
-              sizes="(max-width: 699px) 100vw, 480px"
-              style={{ objectPosition: next.thumb.position }}
-            />
-          </div>
+          <CoverTransition slug={next.slug}>
+            <div className={styles.nextCover}>
+              <Image
+                src={next.thumb.src}
+                alt=""
+                width={next.thumb.width}
+                height={next.thumb.height}
+                quality={85}
+                sizes="(max-width: 699px) 100vw, 480px"
+                style={{ objectPosition: next.thumb.position }}
+              />
+            </div>
+          </CoverTransition>
           <div>
             <p className={styles.resultLabel}>PRÓXIMO PROJETO</p>
             <p className={styles.nextTitle}>

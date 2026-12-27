@@ -7,3 +7,69 @@ html {
 body {
   -webkit-font-smoothing: antialiased;
 }
+
+/* Transição entre páginas (ver _components/page-transition.tsx). */
+::view-transition-old(.page) {
+  animation: page-fade 0.18s ease-in both reverse;
+}
+
+::view-transition-new(.page) {
+  animation:
+    page-fade 0.3s ease-out 0.12s both,
+    page-rise 0.4s cubic-bezier(0.2, 0.7, 0.2, 1) 0.12s both;
+}
+
+::view-transition-group(.cover) {
+  z-index: 1;
+  animation-duration: 0.45s;
+  animation-timing-function: cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+
+::view-transition-image-pair(.cover) {
+  border-radius: 8px;
+  overflow: clip;
+}
+
+::view-transition-old(.cover),
+::view-transition-new(.cover) {
+  height: 100%;
+  object-fit: cover;
+}
+
+/* O menu não se mexe durante a troca. */
+::view-transition-group(site-nav) {
+  z-index: 2;
+  animation: none;
+}
+
+::view-transition-old(site-nav) {
+  display: none;
+}
+
+::view-transition-new(site-nav) {
+  animation: none;
+}
+
+@keyframes page-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes page-rise {
+  from {
+    transform: translateY(12px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+
+  ::view-transition-old(*) {
+    display: none;
+  }
+}
