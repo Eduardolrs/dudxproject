@@ -1,7 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import Image from "next/image";
 import Link from "next/link";
-import { projects } from "@/data/portfolio";
+import { about, profileLinks, projects } from "@/data/portfolio";
 import { CoverTransition } from "./page-transition";
 import { Site } from "./site";
 import styles from "./home.module.css";
@@ -59,6 +59,35 @@ export function HomePage() {
               </div>
             </Link>
           ))}
+        </div>
+      </section>
+
+      <section className={styles.about} id="sobre" aria-labelledby="sobre-titulo">
+        <div className={styles.aboutInner}>
+          <div className={styles.aboutText}>
+            <h2 id="sobre-titulo">
+              Do impresso ao <em>produto digital</em>
+            </h2>
+            {about.paragraphs.map((text) => (
+              <p key={text}>{text}</p>
+            ))}
+          </div>
+          <div>
+            <dl className={styles.aboutFacts}>
+              {about.facts.map(({ label, values }) => (
+                <div key={label}>
+                  <dt>{label}</dt>
+                  {values.map((value) => (
+                    <dd key={value}>{value}</dd>
+                  ))}
+                </div>
+              ))}
+            </dl>
+            <div className={styles.contact}>
+              <p>Vamos conversar?</p>
+              <a href={`mailto:${profileLinks.email}`}>{profileLinks.email}</a>
+            </div>
+          </div>
         </div>
       </section>
     </Site>

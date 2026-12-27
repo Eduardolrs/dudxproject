@@ -73,3 +73,19 @@ export const projects: Project[] = [
     },
   },
 ];
+
+export const about = {
+  paragraphs: [
+    "Comecei no design gráfico, preparando peças para impressão. Passei por agências, criei marcas e campanhas e coordenei um time de criação antes de migrar para produto.",
+    "Desde então, trabalho com produtos digitais de educação, recrutamento tech e vendas. Hoje atuo na Iônica, plataforma educacional da FTD Educação, em jornadas de cadastro, acesso e gestão de usuários.",
+    "Gosto de estar perto do time e de quem vai usar o produto. É essa conexão que mostra como a operação funciona de verdade e ajuda a criar projetos incríveis. Por isso, começo por entrevistas, regras de negócio e fluxos, e sigo até o protótipo testado com usuários.",
+  ],
+  facts: [
+    {
+      label: "FORMAÇÃO",
+      values: ["Design Gráfico, IFPE", "MBA em Gestão de Projetos, USP/Esalq"],
+    },
+    { label: "CERTIFICAÇÃO", values: ["Design System Specialist, Meiuca"] },
+    { label: "IDIOMA", values: ["Inglês avançado"] },
+  ],
+};
