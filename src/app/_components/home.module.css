@@ -85,12 +85,40 @@
   width: 100%;
 }
 
-.card img {
-  width: 100%;
-  height: auto;
+.cover {
+  position: relative;
   aspect-ratio: 1;
   border-radius: 8px;
+  overflow: hidden;
+}
+
+.cover img {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
+}
+
+.cta {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  opacity: 0;
+}
+
+.card:hover .cta,
+.card:focus-visible .cta {
+  opacity: 1;
+}
+
+.card:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 6px;
 }
 
 .cardText {
@@ -199,5 +227,50 @@
     flex-direction: column;
     gap: 60px;
     width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cover img {
+    transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  .cta {
+    transform: translateY(8px);
+    transition:
+      opacity 0.25s ease,
+      transform 0.25s ease;
+  }
+
+  .card:hover .cover img,
+  .card:focus-visible .cover img {
+    transform: scale(1.05);
+  }
+
+  .card:hover .cta,
+  .card:focus-visible .cta {
+    transform: none;
+  }
+
+  /* Abertura: só no primeiro carregamento (ver intro-gate.tsx). */
+  :global(html[data-intro]) .heroCopy h1,
+  :global(html[data-intro]) .heroCopy p,
+  :global(html[data-intro]) .portrait {
+    animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+
+  :global(html[data-intro]) .heroCopy p {
+    animation-delay: 0.12s;
+  }
+
+  :global(html[data-intro]) .portrait {
+    animation-delay: 0.24s;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
   }
 }

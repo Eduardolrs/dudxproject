@@ -22,6 +22,10 @@ export const case3: CaseStudy = {
       value: "2023",
     },
   ],
+  result: {
+    value: "Quase 2x mais cadastros",
+    detail: "Os cadastros mensais passaram de cerca de 7,6 mil em julho para 14,8 mil em outubro de 2022.",
+  },
   hero: {
     image: {
       src: "/images/portfolio/case3-thumb.jpg",

@@ -51,7 +51,8 @@ export type CaseStudy = {
   phoneTitle?: string;
   summary: string;
   meta: { label: string; value: string }[];
+  /** Resultado em destaque, logo abaixo do cabeçalho. */
+  result: { value: string; detail: string };
   hero: { image?: PortfolioImage; prototype?: string; caption?: string };
   sections: { divider?: boolean; blocks: Block[] }[];
-  closingDivider?: boolean;
 };

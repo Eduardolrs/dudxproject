@@ -22,6 +22,10 @@ export const case1: CaseStudy = {
       value: "2025",
     },
   ],
+  result: {
+    value: "Adesão total",
+    detail: "O planejamento saiu do formulário externo e passou a fazer parte do aplicativo usado todos os dias, com mais controle e acompanhamento pela gestão.",
+  },
   hero: {
     prototype: "https://embed.figma.com/proto/MmZYrWgXBCnDkI7MyNgrlJ/03--Copy---Copy-?node-id=2132-3728&viewport=459%2C72%2C0.33&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2132%3A3728&page-id=2132%3A3112&embed-host=share",
     caption: "Plataforma mobile de vendas - fluxo de planejamento diário",

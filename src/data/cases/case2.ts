@@ -23,6 +23,10 @@ export const case2: CaseStudy = {
       value: "2025",
     },
   ],
+  result: {
+    value: "Validado antes de construir",
+    detail: "Pesquisa, fluxos e wireframes ganharam visibilidade e foram validados antes da alta fidelidade e do desenvolvimento.",
+  },
   hero: {
     image: {
       src: "/images/portfolio/case2-hero.png",

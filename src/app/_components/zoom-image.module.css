@@ -1,0 +1,161 @@
+.trigger {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.shadow {
+  box-shadow: 3px 4px 15px 4px rgba(64, 64, 64, 0.1);
+}
+
+.hint {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgb(12, 65, 153);
+  color: #fff;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.hint svg,
+.close svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.trigger:hover .hint,
+.trigger:focus-visible .hint {
+  opacity: 1;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.dialog {
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: rgba(26, 23, 20, 0.94);
+  overscroll-behavior: contain;
+}
+
+.dialog::backdrop {
+  background: none;
+}
+
+.stage {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  padding: 72px 24px 24px;
+  overflow: auto;
+}
+
+.stage button {
+  flex: none;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: #fff;
+}
+
+.stage img {
+  display: block;
+}
+
+.fit {
+  cursor: zoom-in;
+}
+
+.fit img {
+  width: auto;
+  max-width: calc(100vw - 48px);
+  height: auto;
+  max-height: calc(100dvh - 96px);
+}
+
+.zoomed {
+  cursor: zoom-out;
+}
+
+.zoomed img {
+  width: max(200vw, 1000px);
+  max-width: none;
+  height: auto;
+}
+
+.close {
+  position: fixed;
+  top: 16px;
+  right: 24px;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #fff;
+  color: rgb(26, 23, 20);
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.close:focus-visible {
+  outline: 3px solid rgb(120, 170, 255);
+  outline-offset: 2px;
+}
+
+/* Em telas de toque não há hover: o ícone fica sempre visível. */
+@media (hover: none) {
+  .hint {
+    opacity: 0.9;
+  }
+}
+
+@media (min-width: 700px) {
+  .zoomed img {
+    width: 180vw;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dialog[open] {
+    animation: fade 0.2s ease;
+  }
+
+  .dialog[open] .fit img {
+    animation: grow 0.25s ease;
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes grow {
+  from {
+    transform: scale(0.96);
+  }
+}

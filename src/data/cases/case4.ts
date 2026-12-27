@@ -22,6 +22,10 @@ export const case4: CaseStudy = {
       value: "2023",
     },
   ],
+  result: {
+    value: "−59,7% de candidaturas",
+    detail: "A queda era o objetivo: menos volume e mais qualidade. Recrutadores notaram menos candidaturas desalinhadas com as vagas.",
+  },
   hero: {
     image: {
       src: "/images/portfolio/case4-thumb.jpg",
@@ -31,7 +35,6 @@ export const case4: CaseStudy = {
     },
     caption: "Jornada do candidato - do primeiro contato com a vaga ao pós-candidatura",
   },
-  closingDivider: true,
   sections: [
     {
       blocks: [
