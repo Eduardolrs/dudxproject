@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=Fraunces:opsz,wght@9..144,500;9..144,900&family=Montserrat:wght@700&family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=Fraunces:opsz,wght@9..144,500;9..144,900&family=Mohave:wght@500;700&family=Montserrat:wght@700&family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap");
 @import "tailwindcss";
 
 :root {
@@ -695,4 +695,34 @@ figcaption {
     gap: 18px;
     min-width: 0;
   }
+}
+
+/* Home alinhada à referência exportada do Framer */
+@media (min-width: 1200px) {
+  .siteNav { left: 50%; width: min(1200px, 100%); padding-right: 46px; padding-left: 21px; transform: translateX(-50%); }
+}
+.homeHero { max-width: 1200px; min-height: 0; margin: 0 auto; padding: 100px 20px; gap: 40px; background: #e6f0f7; }
+.heroCopy { flex: 0 1 495px; width: 495px; gap: 10px; }
+.heroCopy h1 { font-family: "Mohave", sans-serif; font-size: 46px; font-weight: 700; line-height: 1.12; letter-spacing: 0; color: #1a1714; }
+.heroCopy h1 span { color: inherit; }
+.heroCopy p { font-family: "Open Sans", sans-serif; font-size: 18px; font-weight: 500; line-height: 1.5; letter-spacing: 0.04em; }
+.heroPortrait { flex: 0 1 407px; width: 407px; border-radius: 0; }
+.projectsBand { background: #f0f5f9; padding: 60px; }
+.projectsBand h2 { width: 960px; font-family: "Mohave", sans-serif; font-size: 40px; font-weight: 500; letter-spacing: 0; color: #262626; }
+.projectGrid { grid-template-columns: repeat(3, minmax(0, 1fr)); width: 960px; gap: 40px; }
+.projectCard { gap: 20px; }
+.projectThumb { border-radius: 20px; }
+.projectThumb img { border-radius: 16px; }
+.projectText h3 { font-family: "Open Sans", sans-serif; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; line-height: 1; }
+.projectText p { font-family: "Open Sans", sans-serif; font-size: 18px; letter-spacing: -0.01em; line-height: 1.45; }
+@media (max-width: 1199.98px) {
+  .siteNav { left: 0; width: 100%; transform: none; }
+  .homeHero { padding: 93px 20px 51px; gap: 25px; }
+  .heroCopy { flex: none; width: 100%; }
+  .heroCopy h1 { font-size: 46px; line-height: 1; }
+  .heroCopy p { font-size: 18px; line-height: 1.5; }
+  .heroPortrait { flex: none; width: 195px; }
+  .projectsBand { padding: 20px; }
+  .projectsBand h2 { width: 100%; font-size: 40px; }
+  .projectGrid { display: flex; flex-direction: column; gap: 60px; width: 100%; }
 }
