@@ -1,7 +1,7 @@
 import type { CaseStudy } from "./types";
 
 export const case1: CaseStudy = {
-  slug: "case1",
+  slug: "planejamento-diario",
   title: "**Planejamento** Diário de Performance",
   summary: "Integrando definição de metas diárias ao fluxo operacional de uma plataforma mobile de vendas para o setor de bebidas.",
   meta: [
@@ -45,7 +45,7 @@ export const case1: CaseStudy = {
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case1-form.png",
+              src: "/images/portfolio/planejamento-diario-form.png",
               alt: "Formulário online com perguntas sobre centro de distribuição, matrícula e planejamento, fora do aplicativo de vendas.",
               width: 518,
               height: 364,
@@ -89,7 +89,7 @@ Além do preenchimento realizado pelos vendedores, o fluxo também precisava con
             {
               images: [
                 {
-                  src: "/images/portfolio/case1-flow.png",
+                  src: "/images/portfolio/planejamento-diario-flow.png",
                   alt: "Do início do dia, todos passam pelo formulário externo. O fluxo se divide entre vendedor, supervisor e gestor e termina no início das visitas.",
                   width: 1917,
                   height: 1389,
@@ -100,7 +100,7 @@ Além do preenchimento realizado pelos vendedores, o fluxo também precisava con
             {
               images: [
                 {
-                  src: "/images/portfolio/case1-profiles.png",
+                  src: "/images/portfolio/planejamento-diario-profiles.png",
                   alt: "Vendedor acompanha metas e rota, supervisor acompanha metas e equipe, e gestor acompanha metas gerais.",
                   width: 2594,
                   height: 1137,
@@ -182,7 +182,7 @@ A partir disso, foram desenvolvidos fluxos e wireframes de baixa fidelidade **pa
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case1-sketches.png",
+              src: "/images/portfolio/planejamento-diario-sketches.png",
               alt: "Três telas à mão, em sequência: informar quantidade de clientes, escolher indicadores e definir o compromisso de cada um.",
               width: 700,
               height: 379,
@@ -196,7 +196,7 @@ A partir disso, foram desenvolvidos fluxos e wireframes de baixa fidelidade **pa
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case1-wireframe.png",
+              src: "/images/portfolio/planejamento-diario-wireframe.png",
               alt: "Cinco telas em cinza: preenchimento das metas em duas etapas de rolagem, confirmação do planejamento, justificativa e confirmação da justificativa.",
               width: 2963,
               height: 1236,
@@ -234,7 +234,7 @@ Além dos caminhos principais, o protótipo também contemplou cenários alterna
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case1-prototype-1.png",
+              src: "/images/portfolio/planejamento-diario-prototype-1.png",
               alt: "Quatro telas do aplicativo: metas do dia com resumo de clientes, compromisso por indicador, planejamento concluído e lista para escolher seis indicadores.",
               width: 3396,
               height: 1622,
@@ -246,7 +246,7 @@ Além dos caminhos principais, o protótipo também contemplou cenários alterna
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case1-prototype-2.png",
+              src: "/images/portfolio/planejamento-diario-prototype-2.png",
               alt: "Quatro telas do aplicativo: seis indicadores selecionados, justificativa por motivo pronto, justificativa em texto livre e confirmação do registro.",
               width: 3396,
               height: 1622,

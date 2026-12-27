@@ -1,7 +1,7 @@
 import type { CaseStudy } from "./types";
 
 export const case2: CaseStudy = {
-  slug: "case2",
+  slug: "gestao-de-pricing",
   title: "**Gestão de Pricing e Margens** para uma Indústria Nacional de Grande Porte",
   phoneTitle: "**Painel Admin** para Gestão de Pricing e Margens",
   summary: "Estruturação de um painel administrativo voltado ao controle centralizado de políticas de preço, com foco em rastreabilidade, importação validada de dados e redução de dependência operacional de planilhas manuais.",
@@ -29,7 +29,7 @@ export const case2: CaseStudy = {
   },
   hero: {
     image: {
-      src: "/images/portfolio/case2-hero.png",
+      src: "/images/portfolio/gestao-de-pricing-hero.png",
       alt: "Notebook em uma mesa escura com a tela de cadastro de usuários do painel: busca, filtros e tabela com status de cada pessoa.",
       width: 1536,
       height: 1024,
@@ -53,7 +53,7 @@ A situação se agravava pelo fator tempo. Com produtos de alta rotatividade e v
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case2-flow-current.png",
+              src: "/images/portfolio/gestao-de-pricing-flow-current.png",
               alt: "Sete etapas em sequência: pesquisa de mercado, planilhas, validação manual, troca de e-mails, atualização manual e conferência individual, até o risco de inconsistência, em vermelho.",
               width: 892,
               height: 248,
@@ -119,7 +119,7 @@ O objetivo era construir um modelo mental sólido do sistema antes de propor qua
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case2-flow-platform.png",
+              src: "/images/portfolio/gestao-de-pricing-flow-platform.png",
               alt: "Seis etapas em sequência: painel centralizado, importação validada, controle operacional, auditoria simplificada e gestão centralizada, até logs e rastreabilidade, em verde.",
               width: 891,
               height: 250,
@@ -154,7 +154,7 @@ Os fluxos foram apresentados ao time de produto e desenvolvimento como base para
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case2-flowcharts.png",
+              src: "/images/portfolio/gestao-de-pricing-flowcharts.png",
               alt: "Cinco fluxogramas que separam as ações do usuário das respostas do sistema, com pontos de decisão e caminhos de retorno.",
               width: 958,
               height: 906,
@@ -194,7 +194,7 @@ Os fluxos foram apresentados ao time de produto e desenvolvimento como base para
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case2-dashboard.png",
+              src: "/images/portfolio/gestao-de-pricing-dashboard.png",
               alt: "Tela de boas-vindas com quatro atalhos: cadastrar usuários, planilha de preço, histórico de leitura e cadastrar empresa.",
               width: 1440,
               height: 772,
@@ -218,7 +218,7 @@ Os fluxos foram apresentados ao time de produto e desenvolvimento como base para
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case2-import-modal.png",
+              src: "/images/portfolio/gestao-de-pricing-import-modal.png",
               alt: "Janela com duas áreas para arrastar arquivos, uma para a planilha de preços e outra para a de códigos de barras, cada uma com modelo para baixar.",
               width: 1440,
               height: 851,
@@ -244,7 +244,7 @@ O histórico registra cada leitura realizada pelos vendedores, cruzando produto,
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case2-history.png",
+              src: "/images/portfolio/gestao-de-pricing-history.png",
               alt: "Tabela de leituras com data, usuário, cliente, estado, margem e markup, e filtros por cargo, data, CD e cliente no topo.",
               width: 1440,
               height: 851,

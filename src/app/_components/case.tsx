@@ -247,7 +247,7 @@ export function CasePage({ caseStudy }: { caseStudy: CaseStudy }) {
         </section>
       ))}
 
-      <nav className={styles.next} aria-label="Próximo case">
+      <nav className={styles.next} aria-label="Próximo projeto">
         <Link href={`/${next.slug}`}>
           <div className={styles.nextCover}>
             <Image
@@ -261,7 +261,7 @@ export function CasePage({ caseStudy }: { caseStudy: CaseStudy }) {
             />
           </div>
           <div>
-            <p className={styles.resultLabel}>PRÓXIMO CASE</p>
+            <p className={styles.resultLabel}>PRÓXIMO PROJETO</p>
             <p className={styles.nextTitle}>
               {next.title} <span aria-hidden="true">→</span>
             </p>

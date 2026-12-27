@@ -47,7 +47,7 @@ export function HomePage() {
                   style={{ objectPosition: thumb.position }}
                 />
                 <span className={styles.cta} aria-hidden="true">
-                  Ver case →
+                  Ver projeto →
                 </span>
               </div>
               <div className={styles.cardText}>
