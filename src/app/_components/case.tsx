@@ -156,6 +156,36 @@ function BlockView({ block }: { block: Block }) {
           ))}
         </div>
       );
+    case "table":
+      return (
+        <div className={styles.tableBox}>
+          <table className={styles.table}>
+            <thead>
+              <tr>
+                {block.columns.map((column) => (
+                  <th key={column} scope="col">
+                    {column}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {block.rows.map((row) => (
+                <tr key={row.reason}>
+                  <td>
+                    <span className={cx(styles.status, row.status === "blocked" ? styles.blocked : styles.waiting)}>
+                      {row.status === "blocked" ? "Bloqueado" : "Pendente"}
+                    </span>
+                  </td>
+                  <td>{row.reason}</td>
+                  <td>{row.action}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p className={styles.caption}>{block.caption}</p>
+        </div>
+      );
     case "findings":
       return (
         <ul className={styles.findings}>
@@ -232,10 +262,17 @@ export function CasePage({ caseStudy }: { caseStudy: CaseStudy }) {
             />
           </CoverTransition>
         )}
-        {hero.prototype && (
+        {hero.prototype === "pending" && (
+          <div className={styles.pending}>
+            <p className={styles.resultLabel}>PROTÓTIPO NAVEGÁVEL</p>
+            <p>Em breve</p>
+          </div>
+        )}
+        {hero.prototype && hero.prototype !== "pending" && (
           <iframe
             src={hero.prototype}
             title={`Protótipo no Figma: ${plainTitle}`}
+            style={{ height: hero.prototypeHeight }}
             allowFullScreen
           />
         )}
