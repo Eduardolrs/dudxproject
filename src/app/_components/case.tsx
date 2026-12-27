@@ -1,7 +1,10 @@
-/* eslint-disable @next/next/no-img-element */
+import Image from "next/image";
 import Link from "next/link";
+import { projects } from "@/data/portfolio";
 import type { Block, CaseStudy, Figure } from "@/data/cases/types";
+import { ReadingProgress } from "./reading-progress";
 import { Site } from "./site";
+import { ZoomImage } from "./zoom-image";
 import styles from "./case.module.css";
 
 const cx = (...names: (string | false | undefined)[]) =>
@@ -59,15 +62,11 @@ function FigureBox({ figure }: { figure: Figure }) {
     >
       <div className={styles.images}>
         {figure.images.map((image) => (
-          <img
-            className={cx(figure.shadow && styles.shadow)}
+          <ZoomImage
+            image={image}
             key={image.src}
-            src={image.src}
-            alt={image.alt}
-            width={image.width}
-            height={image.height}
-            loading="lazy"
-            style={{ borderRadius: figure.radius }}
+            radius={figure.radius}
+            shadow={figure.shadow}
           />
         ))}
       </div>
@@ -170,9 +169,12 @@ function BlockView({ block }: { block: Block }) {
 export function CasePage({ caseStudy }: { caseStudy: CaseStudy }) {
   const { title, phoneTitle, hero } = caseStudy;
   const plainTitle = title.replaceAll("**", "");
+  const index = projects.findIndex(({ slug }) => slug === caseStudy.slug);
+  const next = projects[(index + 1) % projects.length];
 
   return (
     <Site className={styles.page}>
+      <ReadingProgress />
       <header className={styles.header}>
         <Link className={styles.back} href="/">
           <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
@@ -201,12 +203,20 @@ export function CasePage({ caseStudy }: { caseStudy: CaseStudy }) {
             </div>
           ))}
         </dl>
+        <section className={styles.result} aria-label="Resultado">
+          <p className={styles.resultLabel}>RESULTADO</p>
+          <p className={styles.resultValue}>{caseStudy.result.value}</p>
+          <p>{caseStudy.result.detail}</p>
+        </section>
       </header>
 
       <figure className={styles.hero}>
         {hero.image && (
-          <img
+          <Image
             className={styles.shadow}
+            preload
+            quality={85}
+            sizes="(max-width: 699px) 160vw, 783px"
             src={hero.image.src}
             alt={hero.image.alt}
             width={hero.image.width}
@@ -236,7 +246,29 @@ export function CasePage({ caseStudy }: { caseStudy: CaseStudy }) {
           </div>
         </section>
       ))}
-      {caseStudy.closingDivider && <hr className={styles.sectionDivider} />}
+
+      <nav className={styles.next} aria-label="Próximo projeto">
+        <Link href={`/${next.slug}`}>
+          <div className={styles.nextCover}>
+            <Image
+              src={next.thumb.src}
+              alt=""
+              width={next.thumb.width}
+              height={next.thumb.height}
+              quality={85}
+              sizes="(max-width: 699px) 100vw, 480px"
+              style={{ objectPosition: next.thumb.position }}
+            />
+          </div>
+          <div>
+            <p className={styles.resultLabel}>PRÓXIMO PROJETO</p>
+            <p className={styles.nextTitle}>
+              {next.title} <span aria-hidden="true">→</span>
+            </p>
+            <p>{next.description}</p>
+          </div>
+        </Link>
+      </nav>
     </Site>
   );
 }

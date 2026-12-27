@@ -1,7 +1,7 @@
 import type { CaseStudy } from "./types";
 
 export const case4: CaseStudy = {
-  slug: "case4",
+  slug: "fluxo-de-candidatura",
   title: "Otimização do **Fluxo de Candidatura**",
   summary: "Reestruturação do fluxo de demonstração de interesse, reduzindo candidaturas desalinhadas e melhorando a qualidade das conexões entre profissionais e empresas de tecnologia.",
   meta: [
@@ -22,16 +22,19 @@ export const case4: CaseStudy = {
       value: "2023",
     },
   ],
+  result: {
+    value: "−59,7% de candidaturas",
+    detail: "A queda era o objetivo: menos volume e mais qualidade. Recrutadores notaram menos candidaturas desalinhadas com as vagas.",
+  },
   hero: {
     image: {
-      src: "/images/portfolio/case4-thumb.jpg",
+      src: "/images/portfolio/fluxo-de-candidatura-thumb.jpg",
       alt: "Notebook com o mapa da jornada do candidato na tela: etapas em colunas, com pontos de contato, ações, objetivos e variação de emoções em linhas.",
       width: 1481,
       height: 941,
     },
     caption: "Jornada do candidato - do primeiro contato com a vaga ao pós-candidatura",
   },
-  closingDivider: true,
   sections: [
     {
       blocks: [
@@ -51,13 +54,13 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case4-before-1.jpg",
+              src: "/images/portfolio/fluxo-de-candidatura-before-1.jpg",
               alt: "Cartão de vaga na lista com o botão Criar perfil para demonstrar interesse ao lado de Ver detalhes.",
               width: 1134,
               height: 435,
             },
             {
-              src: "/images/portfolio/case4-before-2.jpg",
+              src: "/images/portfolio/fluxo-de-candidatura-before-2.jpg",
               alt: "O mesmo cartão com o botão Tenho interesse, que permitia se candidatar sem abrir a vaga.",
               width: 1134,
               height: 435,
@@ -165,7 +168,7 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case4-journey.jpg",
+              src: "/images/portfolio/fluxo-de-candidatura-journey.jpg",
               alt: "Mapa com 17 etapas. A linha de emoção começa alta, cai no meio do percurso e volta a subir nas etapas finais.",
               width: 1585,
               height: 630,
@@ -188,7 +191,7 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case4-current-flow.jpg",
+              src: "/images/portfolio/fluxo-de-candidatura-current-flow.jpg",
               alt: "Fluxograma com muitas decisões e desvios entre login, cadastro e aprovação do perfil, e três saídas diferentes ao longo do caminho.",
               width: 1502,
               height: 665,
@@ -246,7 +249,7 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case4-hypotheses.jpg",
+              src: "/images/portfolio/fluxo-de-candidatura-hypotheses.jpg",
               alt: "Quadro com uma ideia por coluna. As linhas registram o que acreditamos, como verificar, o que medir e quando estaremos certos.",
               width: 1820,
               height: 549,
@@ -275,7 +278,7 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case4-login.jpg",
+              src: "/images/portfolio/fluxo-de-candidatura-login.jpg",
               alt: "Antes, botão claro de baixo contraste e link de cadastro quase invisível. Depois, botão azul-escuro e a opção Cadastrar grátis em destaque.",
               width: 1409,
               height: 667,
@@ -298,7 +301,7 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case4-button-states.png",
+              src: "/images/portfolio/fluxo-de-candidatura-button-states.png",
               alt: "Quatro versões do botão: ativo, interesse já enviado, convite para tornar o perfil visível e bloqueado, com a explicação do motivo ao lado.",
               width: 915,
               height: 662,
@@ -321,7 +324,7 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case4-after.jpg",
+              src: "/images/portfolio/fluxo-de-candidatura-after.jpg",
               alt: "Cartão de vaga na lista apenas com o botão Ver detalhes.",
               width: 1134,
               height: 435,
@@ -341,7 +344,7 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case4-recruiter-panel.jpg",
+              src: "/images/portfolio/fluxo-de-candidatura-recruiter-panel.jpg",
               alt: "Antes, uma lista única de recomendados. Depois, duas abas separam recomendados e candidaturas, e uma medalha identifica quem foi recomendado.",
               width: 1500,
               height: 743,
@@ -370,7 +373,7 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/case4-results.jpg",
+              src: "/images/portfolio/fluxo-de-candidatura-results.jpg",
               alt: "Gráfico de linha de agosto de 2022 a julho de 2023. O volume tem pico em janeiro, cai até abril e se mantém baixo nos meses seguintes.",
               width: 2009,
               height: 583,
