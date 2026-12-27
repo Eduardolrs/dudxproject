@@ -103,10 +103,10 @@ export function HomePage() {
         </div>
         <img
           className="heroPortrait"
-          src="/images/portfolio/hero-portrait.svg"
+          src="https://framerusercontent.com/images/TkgWDTfutnbx4alma9PG7B1qOfk.svg?width=501&height=457"
           alt=""
-          width="554"
-          height="494"
+          width="501"
+          height="457"
         />
         </div>
       </section>
