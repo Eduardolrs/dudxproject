@@ -234,7 +234,7 @@ Para apoiar essa conversa, montei uma tabela de dependências. Ela reúne 14 sit
           text: "Antes, quando uma turma se dividia, todos os estudantes iam para uma só e eram separados depois, à mão. Agora dá para abrir a turma, escolher quem segue, definir o destino e **criar uma turma nova sem sair da migração**. Quem ainda não tem destino pode ficar sem turma e ser organizado depois.",
         },
         screen("estudantes", 1121, 1419, "Lista de turmas do 1º e do 2º ano, cada uma com um campo de destino. A turma 1º Ano A está aberta, com oito estudantes selecionados, e o botão Criar turma aparece acima da lista.", "Seleção de estudantes e turma de destino"),
-        screen("criar-turma", 1800, 1127, "Janela Criar turma aberta sobre a lista de turmas, com os campos nome e etapa mais ano escolar e os botões Cancelar e Criar turma.", "Criação de turma sem sair do fluxo"),
+        screen("criar-turma-janela", 1504, 696, "Janela Criar turma aberta sobre a lista de turmas, com os campos nome e etapa mais ano escolar e os botões Cancelar e Criar turma.", "Criação de turma sem sair do fluxo"),
         { type: "divider" },
         { type: "subheading", text: "Conferir antes de seguir" },
         {
