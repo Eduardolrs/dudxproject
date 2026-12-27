@@ -61,7 +61,7 @@ export const projects: Project[] = [
     description:
       "Integrando definição de metas diárias ao fluxo operacional de uma plataforma mobile de vendas para o setor de bebidas.",
     thumb: {
-      src: "/images/portfolio/case1-thumb.png",
+      src: "https://framerusercontent.com/images/7uc8a6sXDQSynBwntwZhreIoDNo.png?width=1551&height=1014",
       alt: "Telas mobile do planejamento diario de performance",
       width: 1551,
       height: 1014,
@@ -73,7 +73,7 @@ export const projects: Project[] = [
     description:
       "Estruturando uma operação de precificação que dependia inteiramente de planilhas manuais e processos descentralizados.",
     thumb: {
-      src: "/images/portfolio/case2-thumb.png",
+      src: "https://framerusercontent.com/images/yThnjifHAwxzyb3UqW58mzNko.png?width=1659&height=948",
       alt: "Telas do painel de gestao de pricing e margens",
       width: 1659,
       height: 948,
@@ -86,7 +86,7 @@ export const projects: Project[] = [
     description:
       "Repensando a experiência de busca de vagas para ampliar a base ativa e aumentar a conversão de cadastros na plataforma.",
     thumb: {
-      src: "/images/portfolio/case3-thumb.jpg",
+      src: "https://framerusercontent.com/images/BBnxhhzH5kbAz5lsniQrFHE30cQ.jpg?width=2800&height=1885",
       alt: "Interface redesenhada da vitrine de vagas",
       width: 2800,
       height: 1885,
@@ -98,7 +98,7 @@ export const projects: Project[] = [
     description:
       "Pesquisa, mapeamento e redesign de fluxo para otimizar o processo de demonstração de interesse em uma plataforma de recrutamento tech.",
     thumb: {
-      src: "/images/portfolio/case4-thumb.jpg",
+      src: "https://framerusercontent.com/images/NUpJIOnsEcu3ZyqxNOe5vPEvrLc.jpg?width=1481&height=941",
       alt: "Fluxo de candidatura em plataforma de recrutamento tech",
       width: 1481,
       height: 941,

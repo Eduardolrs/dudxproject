@@ -86,30 +86,33 @@ export function SiteFooter() {
 
 export function HomePage() {
   return (
-    <main className="portfolioSite" id="inicio">
+    <main className="portfolioSite portfolioHome" id="inicio">
       <SiteNav />
       <section className="homeHero" aria-label="Apresentação">
+        <div className="homeHeroInner">
         <div className="heroCopy">
           <h1>
             Transformando sistemas complexos em{" "}
             <span>experiências simples</span>
           </h1>
           <p>
-            Senior Product Designer com mais de 5 anos de experiência em
+            Product Designer com mais de 5 anos de experiência em
             produtos digitais, atuando na construção de fluxos mais intuitivos,
             eficientes e funcionais.
           </p>
         </div>
         <img
           className="heroPortrait"
-          src="/images/portfolio/hero-portrait.svg"
+          src="https://framerusercontent.com/images/TkgWDTfutnbx4alma9PG7B1qOfk.svg?width=501&height=457"
           alt=""
-          width="554"
-          height="494"
+          width="501"
+          height="457"
         />
+        </div>
       </section>
 
       <section className="projectsBand" id="projetos">
+        <div className="projectsInner">
         <h2>Projetos</h2>
         <div className="projectGrid">
           {projects.map((project) => (
@@ -135,6 +138,7 @@ export function HomePage() {
               </div>
             </Link>
           ))}
+        </div>
         </div>
       </section>
       <SiteFooter />
