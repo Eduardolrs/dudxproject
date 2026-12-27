@@ -118,7 +118,13 @@
   text-decoration: underline;
 }
 
-@media (max-width: 1199.98px) {
+@media (min-width: 700px) and (max-width: 999.98px) {
+  .footer {
+    padding: 100px 40px;
+  }
+}
+
+@media (max-width: 699.98px) {
   .navLinks {
     display: none;
   }

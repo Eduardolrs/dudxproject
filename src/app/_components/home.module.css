@@ -1,5 +1,5 @@
 /* Home: medidas, cores e fontes extraídas do projeto no Framer.
-   Desktop a partir de 1200px; abaixo disso vale o layout "Phone". */
+   Desktop a partir de 1200px e "Phone" abaixo de 700px. */
 
 /* Apresentação */
 
@@ -116,7 +116,46 @@
   text-wrap: balance;
 }
 
-@media (max-width: 1199.98px) {
+/* Tablets e notebooks pequenos (700 a 1199px): não existe no Framer,
+   é o layout de desktop com medidas flexíveis. */
+
+@media (min-width: 700px) and (max-width: 1199.98px) {
+  .hero {
+    padding: 124px 40px 60px;
+  }
+
+  .heroCopy {
+    flex: 0 1 495px;
+    min-width: 0;
+  }
+
+  .heroCopy h1 {
+    font-size: clamp(36px, 4.6vw, 46px);
+  }
+
+  .portrait {
+    flex: none;
+    width: clamp(260px, 36vw, 407px);
+    height: auto;
+    aspect-ratio: 1.12;
+  }
+}
+
+@media (min-width: 700px) and (max-width: 999.98px) {
+  .projects {
+    padding: 48px 40px;
+  }
+
+  .projects h2 {
+    width: 100%;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 699.98px) {
   .hero {
     flex-direction: column-reverse;
     align-items: flex-start;
