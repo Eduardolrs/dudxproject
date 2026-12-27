@@ -1,0 +1,164 @@
+/* Home: medidas, cores e fontes extraídas do projeto no Framer.
+   Desktop a partir de 1200px; abaixo disso vale o layout "Phone". */
+
+/* Apresentação */
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 140px 20px 60px;
+  background: rgb(230, 240, 247);
+}
+
+.heroCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 495px;
+}
+
+.heroCopy h1 {
+  margin: 0;
+  color: var(--ink);
+  font-family: Mohave, Arial, sans-serif;
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.heroAccent {
+  color: var(--accent);
+}
+
+.heroCopy p {
+  margin: 0;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  text-wrap: balance;
+}
+
+.portrait {
+  width: 407px;
+  height: 362px;
+  object-fit: contain;
+}
+
+/* Projetos */
+
+.projects {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 60px;
+  background: rgb(240, 245, 249);
+}
+
+.projects h2 {
+  width: 946px;
+  max-width: 100%;
+  margin: 0;
+  font-family: Mohave, Arial, sans-serif;
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  align-items: start;
+  gap: 40px;
+  width: 960px;
+  max-width: 100%;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.cardText {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cardText h3 {
+  margin: 0;
+  color: var(--accent);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.cardText p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+@media (max-width: 1199.98px) {
+  .hero {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    padding: 93px 20px 51px;
+  }
+
+  .heroCopy {
+    gap: 25px;
+    width: 100%;
+  }
+
+  .heroCopy h1 {
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 1;
+  }
+
+  .heroLead {
+    font-size: 46px;
+  }
+
+  .heroCopy p {
+    line-height: 1.4;
+  }
+
+  .portrait {
+    width: 195px;
+    height: 173px;
+  }
+
+  .projects {
+    padding: 20px;
+  }
+
+  .projects h2 {
+    width: 100%;
+  }
+
+  .grid {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    width: 100%;
+  }
+}
