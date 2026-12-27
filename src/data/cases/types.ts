@@ -49,8 +49,6 @@ export type CaseStudy = {
   title: string;
   /** Título alternativo para telas menores que 1200px. */
   phoneTitle?: string;
-  /** "small": título com 40px em telas menores, em vez de 46px. */
-  phoneTitleSize?: "small";
   summary: string;
   meta: { label: string; value: string }[];
   hero: { image?: PortfolioImage; prototype?: string; caption?: string };

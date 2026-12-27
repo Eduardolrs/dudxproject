@@ -181,11 +181,7 @@ export function CasePage({ caseStudy }: { caseStudy: CaseStudy }) {
           Voltar
         </Link>
         <div className={styles.intro}>
-          <h1
-            className={cx(
-              caseStudy.phoneTitleSize === "small" && styles.smallTitle,
-            )}
-          >
+          <h1>
             <span className={cx(phoneTitle && styles.desktopOnly)}>
               <Inline as="em" text={title} />
             </span>
