@@ -1,0 +1,296 @@
+/* Home: medidas, cores e fontes extraídas do projeto no Framer.
+   Desktop a partir de 1200px; abaixo disso vale o layout "Phone". */
+
+.page {
+  --ink: rgb(26, 23, 20);
+  --text: rgb(38, 38, 38);
+  --accent: rgb(12, 65, 153);
+
+  background: rgb(250, 250, 250);
+  color: var(--text);
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.2;
+  overflow: clip;
+}
+
+/* Navegação */
+
+.nav {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 1;
+  height: 64px;
+  background: #fff;
+  box-shadow: inset 0 -1px rgba(0, 0, 0, 0.08);
+  color: var(--ink);
+}
+
+.navBrand {
+  position: absolute;
+  top: 25px;
+  left: 21px;
+  font-family: Montserrat, Arial, sans-serif;
+  font-weight: 700;
+  line-height: 0.9;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+}
+
+.navLinks {
+  position: absolute;
+  top: 0;
+  right: 55.6px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  height: 64px;
+  font-family: "DM Mono", monospace;
+  font-weight: 500;
+}
+
+.navLinks a {
+  text-decoration: underline;
+  transition: transform 0.4s cubic-bezier(0.34, 1.3, 0.64, 1);
+}
+
+.navLinks a:hover {
+  transform: scale(1.1);
+}
+
+/* Apresentação */
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 140px 20px 60px;
+  background: rgb(230, 240, 247);
+}
+
+.heroCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 495px;
+}
+
+.heroCopy h1 {
+  margin: 0;
+  color: var(--ink);
+  font-family: Mohave, Arial, sans-serif;
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.heroAccent {
+  color: var(--accent);
+}
+
+.heroCopy p {
+  margin: 0;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  text-wrap: balance;
+}
+
+.portrait {
+  width: 407px;
+  height: 362px;
+  object-fit: contain;
+}
+
+/* Projetos */
+
+.projects {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 60px;
+  background: rgb(240, 245, 249);
+}
+
+.projects h2 {
+  width: 946px;
+  max-width: 100%;
+  margin: 0;
+  font-family: Mohave, Arial, sans-serif;
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  align-items: start;
+  gap: 40px;
+  width: 960px;
+  max-width: 100%;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.cardText {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cardText h3 {
+  margin: 0;
+  color: var(--accent);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.cardText p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+/* Rodapé */
+
+.footer {
+  padding: 100px 20px;
+  background: var(--ink);
+  box-shadow: inset 0 1px rgb(238, 238, 238);
+}
+
+.footerInner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.footerIntro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  color: #fff;
+  font-size: 18px;
+  line-height: 0.9;
+}
+
+.footerIntro p {
+  margin: 0;
+  font-family: Montserrat, Arial, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+}
+
+.footerIntro a {
+  opacity: 0.48;
+}
+
+.footerLinks {
+  display: flex;
+  justify-content: space-between;
+  width: 259px;
+  color: rgb(242, 237, 228);
+  font-family: InterVariable, Arial, sans-serif;
+  font-feature-settings: "cv01", "cv05", "cv09", "cv11";
+  font-size: 15px;
+  font-variation-settings: "opsz" 24;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.footerLinks a {
+  text-decoration: underline;
+}
+
+@media (max-width: 1199.98px) {
+  .navLinks {
+    display: none;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    padding: 93px 20px 51px;
+  }
+
+  .heroCopy {
+    gap: 25px;
+    width: 100%;
+  }
+
+  .heroCopy h1 {
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 1;
+  }
+
+  .heroLead {
+    font-size: 46px;
+  }
+
+  .heroCopy p {
+    line-height: 1.4;
+  }
+
+  .portrait {
+    width: 195px;
+    height: 173px;
+  }
+
+  .projects {
+    padding: 20px;
+  }
+
+  .projects h2 {
+    width: 100%;
+  }
+
+  .grid {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    width: 100%;
+  }
+
+  .footer {
+    padding: 57px 20px;
+  }
+
+  .footerInner {
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navLinks a {
+    transition: none;
+  }
+}

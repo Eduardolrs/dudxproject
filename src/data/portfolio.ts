@@ -62,7 +62,7 @@ export const projects: Project[] = [
       "Integrando definição de metas diárias ao fluxo operacional de uma plataforma mobile de vendas para o setor de bebidas.",
     thumb: {
       src: "/images/portfolio/case1-thumb.png",
-      alt: "Telas mobile do planejamento diario de performance",
+      alt: "Telas mobile do planejamento diário de performance",
       width: 1551,
       height: 1014,
     },
@@ -74,7 +74,7 @@ export const projects: Project[] = [
       "Estruturando uma operação de precificação que dependia inteiramente de planilhas manuais e processos descentralizados.",
     thumb: {
       src: "/images/portfolio/case2-thumb.png",
-      alt: "Telas do painel de gestao de pricing e margens",
+      alt: "Telas do painel de gestão de pricing e margens",
       width: 1659,
       height: 948,
       position: "center top",

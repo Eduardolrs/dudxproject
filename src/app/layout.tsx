@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Eduardo Ramalho",
   description:
-    "Senior Product Designer especializado em transformar sistemas complexos em experiencias simples.",
+    "Product Designer com mais de 5 anos de experiência em produtos digitais, atuando na construção de fluxos mais intuitivos, eficientes e funcionais.",
 };
 
 export default function RootLayout({

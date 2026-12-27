@@ -5,7 +5,6 @@ import {
   CaseStudy,
   PortfolioImage,
   profileLinks,
-  projects,
 } from "@/data/portfolio";
 
 function SiteImage({
@@ -81,64 +80,6 @@ export function SiteFooter() {
         </div>
       </div>
     </footer>
-  );
-}
-
-export function HomePage() {
-  return (
-    <main className="portfolioSite" id="inicio">
-      <SiteNav />
-      <section className="homeHero" aria-label="Apresentação">
-        <div className="heroCopy">
-          <h1>
-            Transformando sistemas complexos em{" "}
-            <span>experiências simples</span>
-          </h1>
-          <p>
-            Senior Product Designer com mais de 5 anos de experiência em
-            produtos digitais, atuando na construção de fluxos mais intuitivos,
-            eficientes e funcionais.
-          </p>
-        </div>
-        <img
-          className="heroPortrait"
-          src="/images/portfolio/hero-portrait.svg"
-          alt=""
-          width="554"
-          height="494"
-        />
-      </section>
-
-      <section className="projectsBand" id="projetos">
-        <h2>Projetos</h2>
-        <div className="projectGrid">
-          {projects.map((project) => (
-            <Link
-              className="projectCard"
-              href={`/${project.slug}`}
-              key={project.slug}
-            >
-              <div className="projectThumb">
-                <img
-                  src={project.thumb.src}
-                  alt={project.thumb.alt}
-                  width={project.thumb.width}
-                  height={project.thumb.height}
-                  style={{
-                    objectPosition: project.thumb.position ?? "center",
-                  }}
-                />
-              </div>
-              <div className="projectText">
-                <h3>{project.title}</h3>
-                <p>{project.description}</p>
-              </div>
-            </Link>
-          ))}
-        </div>
-      </section>
-      <SiteFooter />
-    </main>
   );
 }
 

@@ -1,4 +1,4 @@
-import { HomePage } from "./_components/portfolio";
+import { HomePage } from "./_components/home";
 
 export default function Page() {
   return <HomePage />;
