@@ -845,7 +845,6 @@ figcaption {
   }
   .portfolioSite:not(.caseSite) .projectsBand { padding: 30px 20px 34px; }
    .portfolioSite:not(.caseSite) .projectsInner { width: min(calc(100% - 48px), 1200px); }
-  .portfolioSite:not(.caseSite) .projectsInner,
   .portfolioSite:not(.caseSite) .projectsBand h2,
   .portfolioSite:not(.caseSite) .projectGrid { width: 100%; }
   .portfolioSite:not(.caseSite) .projectGrid {
