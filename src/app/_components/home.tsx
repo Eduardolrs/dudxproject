@@ -32,8 +32,7 @@ export function HomePage() {
         />
       </section>
 
-      <section className={styles.projects} id="projetos">
-        <h2>Projetos</h2>
+      <section className={styles.projects} id="projetos" aria-label="Projetos">
         <div className={styles.grid}>
           {projects.map(({ slug, title, description, cover }) => (
             <Link className={styles.card} href={`/${slug}`} key={slug}>
@@ -41,7 +40,7 @@ export function HomePage() {
                 <ProjectCover {...cover} />
               </CoverTransition>
               <div className={styles.cardText}>
-                <h3>{title}</h3>
+                <h2>{title}</h2>
                 <p>{description}</p>
               </div>
             </Link>

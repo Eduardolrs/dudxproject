@@ -58,16 +58,6 @@
   background: rgb(240, 245, 249);
 }
 
-.projects h2 {
-  width: 960px;
-  max-width: 100%;
-  margin: 0;
-  font-family: Mohave, Arial, sans-serif;
-  font-size: 40px;
-  font-weight: 500;
-  line-height: 1.2;
-}
-
 .grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -146,7 +136,7 @@
     opacity: 1;
   }
 
-  .card:hover h3 {
+  .card:hover h2 {
     color: var(--accent);
   }
 }
@@ -162,7 +152,7 @@
   gap: 8px;
 }
 
-.cardText h3 {
+.cardText h2 {
   margin: 0;
   font-family: Mohave, Arial, sans-serif;
   font-size: 26px;
@@ -171,7 +161,7 @@
   text-wrap: balance;
 }
 
-.card:nth-child(-n + 2) h3 {
+.card:nth-child(-n + 2) h2 {
   font-size: 32px;
   line-height: 1.05;
 }
@@ -212,10 +202,6 @@
     padding: 48px 40px;
   }
 
-  .projects h2 {
-    width: 100%;
-  }
-
   /* Um projeto em destaque e os outros quatro em pares. */
   .grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -234,7 +220,7 @@
     aspect-ratio: 1 !important;
   }
 
-  .card:nth-child(2) h3 {
+  .card:nth-child(2) h2 {
     font-size: 26px;
     line-height: 1.1;
   }
@@ -272,11 +258,7 @@
   }
 
   .projects {
-    padding: 20px;
-  }
-
-  .projects h2 {
-    width: 100%;
+    padding: 40px 20px;
   }
 
   .grid {
@@ -290,8 +272,8 @@
     width: 100%;
   }
 
-  .cardText h3,
-  .card:nth-child(-n + 2) h3 {
+  .cardText h2,
+  .card:nth-child(-n + 2) h2 {
     font-size: 28px;
     line-height: 1.1;
   }
