@@ -157,7 +157,7 @@ Os fluxos foram apresentados ao time de produto e desenvolvimento como base para
               height: 1754,
             },
           ],
-          caption: "Mapeamento dos principais fluxos operacionais da plataforma, incluindo cadastro de usuários, primeiro acesso, importação de tabelas, histórico de leituras, gestão de perfis e estados de erro e validação.",
+          caption: "Fluxo de importação de tabelas, com validação dos dados e caminhos de erro",
         },
         {
           type: "text",
