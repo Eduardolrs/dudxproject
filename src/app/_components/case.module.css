@@ -368,11 +368,6 @@
   border-radius: 20px;
 }
 
-.sand {
-  border-radius: 20px;
-  background: rgb(242, 237, 228);
-}
-
 .images {
   display: flex;
   gap: 10px;

@@ -53,10 +53,10 @@ A situação se agravava pelo fator tempo. Com produtos de alta rotatividade e v
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/gestao-de-pricing-flow-current.png",
-              alt: "Sete etapas em sequência: pesquisa de mercado, planilhas, validação manual, troca de e-mails, atualização manual e conferência individual, até o risco de inconsistência, em vermelho.",
-              width: 892,
-              height: 248,
+              src: "/images/portfolio/gestao-de-pricing-fluxo-atual.png",
+              alt: "Sete etapas em sequência: pesquisa de mercado, planilhas Excel, validação manual, troca de e-mails, atualização manual e conferência individual, até o risco de inconsistência, em vermelho. Da conferência, uma seta tracejada volta às planilhas: o ciclo de retrabalho.",
+              width: 2240,
+              height: 1040,
             },
           ],
           caption: "Mapeamento do fluxo operacional atual e pontos de decisão críticos",
@@ -117,10 +117,10 @@ O objetivo era construir um modelo mental sólido do sistema antes de propor qua
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/gestao-de-pricing-flow-platform.png",
-              alt: "Seis etapas em sequência: painel centralizado, importação validada, controle operacional, auditoria simplificada e gestão centralizada, até logs e rastreabilidade, em verde.",
-              width: 891,
-              height: 250,
+              src: "/images/portfolio/gestao-de-pricing-fluxo-plataforma.png",
+              alt: "Seis etapas em sequência: painel centralizado, importação validada, controle operacional, auditoria simplificada e gestão centralizada, até logs e rastreabilidade, em azul.",
+              width: 2240,
+              height: 1040,
             },
           ],
           caption: "Fluxos operacionais desenvolvidos para reduzir ambiguidades e organizar decisões críticas",
@@ -151,15 +151,13 @@ Os fluxos foram apresentados ao time de produto e desenvolvimento como base para
           type: "figure",
           images: [
             {
-              src: "/images/portfolio/gestao-de-pricing-flowcharts.png",
-              alt: "Cinco fluxogramas que separam as ações do usuário das respostas do sistema, com pontos de decisão e caminhos de retorno.",
-              width: 958,
-              height: 906,
+              src: "/images/portfolio/gestao-de-pricing-fluxogramas.png",
+              alt: "Fluxograma da importação de tabelas, com ações do usuário, respostas do sistema e decisões. Se há erros, a pessoa pode ignorar as linhas com problema ou recebe orientação e volta a importar a planilha.",
+              width: 2240,
+              height: 1754,
             },
           ],
           caption: "Mapeamento dos principais fluxos operacionais da plataforma, incluindo cadastro de usuários, primeiro acesso, importação de tabelas, histórico de leituras, gestão de perfis e estados de erro e validação.",
-          radius: 18,
-          tone: "sand",
         },
         {
           type: "text",

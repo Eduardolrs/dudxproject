@@ -16,7 +16,6 @@ export type Figure = {
   shadow?: boolean;
   /** Moldura com cantos de 20px. */
   rounded?: boolean;
-  tone?: "sand";
   /** Sobrepõe as duas imagens (antes e depois) com uma divisória arrastável. */
   compare?: true;
 };

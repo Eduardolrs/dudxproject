@@ -59,7 +59,6 @@ function FigureBox({ figure }: { figure: Figure }) {
         figure.size === "compact" && styles.compact,
         !framed && styles.plain,
         figure.rounded && styles.rounded,
-        figure.tone === "sand" && styles.sand,
       )}
     >
       <div className={styles.images}>
