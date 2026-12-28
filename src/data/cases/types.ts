@@ -16,7 +16,6 @@ export type Figure = {
   shadow?: boolean;
   /** Moldura com cantos de 20px. */
   rounded?: boolean;
-  tone?: "sand";
   /** Sobrepõe as duas imagens (antes e depois) com uma divisória arrastável. */
   compare?: true;
 };
@@ -31,7 +30,6 @@ export type Block =
   | { type: "disclaimer"; text: string }
   | { type: "callout"; text: string }
   | { type: "quote"; text: string }
-  | { type: "divider" }
   | ({ type: "figure" } & Figure)
   | { type: "figureRow"; figures: Figure[] }
   | {
@@ -70,5 +68,5 @@ export type CaseStudy = {
     prototypeHeight?: number;
     caption?: string;
   };
-  sections: { divider?: boolean; blocks: Block[] }[];
+  sections: { blocks: Block[] }[];
 };

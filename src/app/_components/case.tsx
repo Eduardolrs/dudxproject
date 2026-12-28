@@ -59,7 +59,6 @@ function FigureBox({ figure }: { figure: Figure }) {
         figure.size === "compact" && styles.compact,
         !framed && styles.plain,
         figure.rounded && styles.rounded,
-        figure.tone === "sand" && styles.sand,
       )}
     >
       <div className={styles.images}>
@@ -105,8 +104,6 @@ function BlockView({ block }: { block: Block }) {
           {block.text}
         </blockquote>
       );
-    case "divider":
-      return <hr className={styles.divider} />;
     case "figure":
       return <FigureBox figure={block} />;
     case "figureRow":
@@ -283,7 +280,6 @@ export function CasePage({ caseStudy }: { caseStudy: CaseStudy }) {
 
       {caseStudy.sections.map((section, i) => (
         <section className={styles.section} key={i}>
-          {section.divider && <hr className={styles.sectionDivider} />}
           <div className={styles.content}>
             {section.blocks.map((block, j) => (
               <BlockView block={block} key={j} />

@@ -4,7 +4,6 @@
 .page {
   --box: rgb(213, 225, 235);
   --box-light: rgb(224, 236, 255);
-  --rule: rgb(186, 186, 186);
   --muted: rgb(103, 103, 103);
   --display: Mohave, Arial, sans-serif;
 
@@ -256,15 +255,6 @@
 
 /* Seções */
 
-.sectionDivider {
-  width: 900px;
-  max-width: 100%;
-  height: 1px;
-  margin: 0 auto;
-  border: 0;
-  background: var(--rule);
-}
-
 .content {
   display: flex;
   flex-direction: column;
@@ -295,6 +285,15 @@
   font-size: 20px;
   font-weight: 700;
   line-height: 1.6;
+}
+
+/* Respiro entre um subtópico e o anterior. */
+.content > * + .subheading {
+  margin-top: 24px;
+}
+
+.content > .heading + .subheading {
+  margin-top: 0;
 }
 
 .heavy {
@@ -346,14 +345,6 @@
   letter-spacing: -0.02em;
 }
 
-.divider {
-  width: 100%;
-  height: 1px;
-  margin: 0;
-  border: 0;
-  background: var(--rule);
-}
-
 /* Figuras */
 
 .figure {
@@ -375,11 +366,6 @@
 
 .rounded {
   border-radius: 20px;
-}
-
-.sand {
-  border-radius: 20px;
-  background: rgb(242, 237, 228);
 }
 
 .images {
@@ -658,8 +644,7 @@
     margin-left: -4px;
   }
 
-  .hero,
-  .sectionDivider {
+  .hero {
     max-width: calc(100% - 80px);
   }
 
