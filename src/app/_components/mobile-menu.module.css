@@ -1,0 +1,122 @@
+.menu {
+  display: none;
+}
+
+@media (max-width: 699.98px) {
+  .menu {
+    display: block;
+  }
+}
+
+.toggle {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.toggle svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.toggle:focus-visible,
+.links a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}
+
+/* A página não rola por trás do menu aberto. */
+:global(html):has(.panel[open]) {
+  overflow: hidden;
+}
+
+.panel {
+  position: fixed;
+  inset: 0 0 0 auto;
+  width: min(300px, 82vw);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #fff;
+  color: var(--ink);
+  overscroll-behavior: contain;
+}
+
+.panel::backdrop {
+  background: rgba(26, 23, 20, 0.5);
+}
+
+.content {
+  min-height: 100%;
+  padding: 80px 24px 32px;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+}
+
+.links a {
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  font-family: Mohave, Arial, sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.links a:active {
+  color: var(--accent);
+}
+
+/* Entra e sai deslizando. Sem suporte no navegador, abre e fecha direto. */
+@media (prefers-reduced-motion: no-preference) {
+  .panel,
+  .panel::backdrop {
+    transition:
+      transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1),
+      opacity 0.3s ease,
+      overlay 0.3s allow-discrete,
+      display 0.3s allow-discrete;
+  }
+
+  .panel {
+    transform: translateX(100%);
+  }
+
+  .panel::backdrop {
+    opacity: 0;
+  }
+
+  .panel[open] {
+    transform: none;
+  }
+
+  .panel[open]::backdrop {
+    opacity: 1;
+  }
+
+  @starting-style {
+    .panel[open] {
+      transform: translateX(100%);
+    }
+
+    .panel[open]::backdrop {
+      opacity: 0;
+    }
+  }
+}

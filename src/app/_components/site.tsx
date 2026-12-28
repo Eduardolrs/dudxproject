@@ -14,6 +14,7 @@ import "@fontsource/open-sans/latin-800.css";
 import "inter-ui/inter-variable-latin.css";
 import Link from "next/link";
 import { profileLinks } from "@/data/portfolio";
+import { MobileMenu } from "./mobile-menu";
 import { PageTransition } from "./page-transition";
 import styles from "./site.module.css";
 
@@ -46,6 +47,26 @@ function ExternalLink({
 }
 
 export function SiteNav({ fixed = false }: { fixed?: boolean }) {
+  const links = (
+    <>
+      <Link href="/#sobre" data-track="Sobre">Sobre</Link>
+      <ExternalLink
+        href={profileLinks.linkedin}
+        event="Linkedin"
+        place="menu"
+      >
+        Linkedin
+      </ExternalLink>
+      <ExternalLink
+        href={profileLinks.resume}
+        event="Currículo"
+        place="menu"
+      >
+        Currículo
+      </ExternalLink>
+    </>
+  );
+
   return (
     <nav
       className={fixed ? `${styles.nav} ${styles.navFixed}` : styles.nav}
@@ -56,23 +77,8 @@ export function SiteNav({ fixed = false }: { fixed?: boolean }) {
       <Link className={styles.navBrand} href="/">
         EDUARDO RAMALHO.
       </Link>
-      <div className={styles.navLinks}>
-        <Link href="/#sobre" data-track="Sobre">Sobre</Link>
-        <ExternalLink
-          href={profileLinks.linkedin}
-          event="Linkedin"
-          place="menu"
-        >
-          Linkedin
-        </ExternalLink>
-        <ExternalLink
-          href={profileLinks.resume}
-          event="Currículo"
-          place="menu"
-        >
-          Currículo
-        </ExternalLink>
-      </div>
+      <div className={styles.navLinks}>{links}</div>
+      <MobileMenu>{links}</MobileMenu>
     </nav>
   );
 }
