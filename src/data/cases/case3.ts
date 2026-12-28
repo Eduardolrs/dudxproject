@@ -52,7 +52,6 @@ O projeto teve como objetivo central redesenhar a experiência de navegação e 
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -89,7 +88,6 @@ O projeto teve como objetivo central redesenhar a experiência de navegação e 
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -126,7 +124,6 @@ O projeto teve como objetivo central redesenhar a experiência de navegação e 
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -153,7 +150,6 @@ O projeto teve como objetivo central redesenhar a experiência de navegação e 
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -188,7 +184,6 @@ O projeto teve como objetivo central redesenhar a experiência de navegação e 
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -242,7 +237,6 @@ O projeto teve como objetivo central redesenhar a experiência de navegação e 
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -284,7 +278,6 @@ O projeto teve como objetivo central redesenhar a experiência de navegação e 
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -327,7 +320,6 @@ O projeto teve como objetivo central redesenhar a experiência de navegação e 
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -358,7 +350,6 @@ O projeto teve como objetivo central redesenhar a experiência de navegação e 
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",

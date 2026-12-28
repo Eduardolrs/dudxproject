@@ -121,9 +121,6 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           text: "Matriz CSD - base para priorização dos temas investigados nas entrevistas",
         },
         {
-          type: "divider",
-        },
-        {
           type: "subheading",
           text: "Entrevistas semiestruturadas",
         },
@@ -154,9 +151,6 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           ],
         },
         {
-          type: "divider",
-        },
-        {
           type: "subheading",
           text: "Jornada de demonstração de interesse",
         },
@@ -177,9 +171,6 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           caption: "Jornada do candidato",
         },
         {
-          type: "divider",
-        },
-        {
           type: "subheading",
           text: "Fluxograma do estado atual",
         },
@@ -198,9 +189,6 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
             },
           ],
           caption: "Fluxograma do estado atual - caminhos possíveis e pontos críticos de abandono",
-        },
-        {
-          type: "divider",
         },
         {
           type: "subheading",
@@ -235,9 +223,6 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           ],
         },
         {
-          type: "divider",
-        },
-        {
           type: "subheading",
           text: "Estresse das ideias via estrutura de hipóteses",
         },
@@ -260,7 +245,6 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -294,9 +278,6 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
           caption: "Revisão da página de login - maior visibilidade do cadastro, contraste aprimorado e acessibilidade preservada",
         },
         {
-          type: "divider",
-        },
-        {
           type: "subheading",
           text: "Novos estados do botão de interesse",
         },
@@ -315,9 +296,6 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
             },
           ],
           caption: "Quatro estados do botão - cada situação com feedback claro e orientação para o próximo passo",
-        },
-        {
-          type: "divider",
         },
         {
           type: "subheading",
@@ -362,7 +340,6 @@ A pergunta central que guiou o projeto foi: **as demonstrações de interesse es
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",

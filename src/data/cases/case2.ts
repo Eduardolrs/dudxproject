@@ -64,7 +64,6 @@ A situação se agravava pelo fator tempo. Com produtos de alta rotatividade e v
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -103,7 +102,6 @@ A situação se agravava pelo fator tempo. Com produtos de alta rotatividade e v
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -138,7 +136,6 @@ O objetivo era construir um modelo mental sólido do sistema antes de propor qua
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -171,7 +168,6 @@ Os fluxos foram apresentados ao time de produto e desenvolvimento como base para
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -258,7 +254,6 @@ O histórico registra cada leitura realizada pelos vendedores, cruzando produto,
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -273,9 +268,6 @@ O histórico registra cada leitura realizada pelos vendedores, cruzando produto,
 — Redução de retrabalho com feedback de validação automático no momento da importação
 — Auditorias internas viabilizadas com histórico centralizado e filtrável por múltiplos critérios
 — Maior segurança para o time de pricing ao executar operações críticas dentro de uma plataforma estruturada.`,
-        },
-        {
-          type: "divider",
         },
         {
           type: "text",

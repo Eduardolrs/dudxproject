@@ -71,7 +71,6 @@ export const case1: CaseStudy = {
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -123,7 +122,6 @@ Ao mesmo tempo, era necessário **garantir que o processo permanecesse rápido e
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -158,7 +156,6 @@ Ao mesmo tempo, era necessário **garantir que o processo permanecesse rápido e
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -220,7 +217,6 @@ Além dos caminhos principais, o protótipo também contemplou cenários alterna
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",
@@ -268,7 +264,6 @@ O resultado foi uma experiência mais conectada à rotina operacional dos usuár
       ],
     },
     {
-      divider: true,
       blocks: [
         {
           type: "heading",

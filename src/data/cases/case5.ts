@@ -58,7 +58,6 @@ Meu trabalho foi investigar o que travava essa jornada e redesenhar o fluxo, da 
       ],
     },
     {
-      divider: true,
       blocks: [
         { type: "heading", text: "Entendendo a migração antes de redesenhar as telas" },
         {
@@ -101,7 +100,6 @@ O que mais se repetiu:
           type: "text",
           text: "Analisei 127 chamados da central de relacionamento ao cliente. Ao detalhar os casos pelos mesmos cinco momentos, percebi que **a maioria acontecia antes da migração em si**, nas fases de preparar e entender. A escola não travava só na tela: muitas vezes, nem sabia que precisava chegar até ela.",
         },
-        { type: "divider" },
         { type: "subheading", text: "Jornada do gestor" },
         {
           type: "text",
@@ -122,7 +120,6 @@ O que mais se repetiu:
       ],
     },
     {
-      divider: true,
       blocks: [
         { type: "heading", text: "Das regras de negócio às dependências do fluxo" },
         {
@@ -175,7 +172,6 @@ Para apoiar essa conversa, montei uma tabela de dependências. Ela reúne 14 sit
       ],
     },
     {
-      divider: true,
       blocks: [
         { type: "heading", text: "Quatro tensões que direcionaram o projeto" },
         {
@@ -207,7 +203,6 @@ Para apoiar essa conversa, montei uma tabela de dependências. Ela reúne 14 sit
       ],
     },
     {
-      divider: true,
       blocks: [
         { type: "heading", text: "Da tensão à decisão" },
         {
@@ -220,14 +215,12 @@ Para apoiar essa conversa, montei uma tabela de dependências. Ela reúne 14 sit
           text: "“Ativar contrato” deu lugar a “Ativar novo ano letivo”. A consequência aparece antes do botão, em linguagem direta, e a ação só é liberada depois que a pessoa confirma que está ciente.",
         },
         screen("ativar", 1118, 627, "Ilustração de uma gestora com um livro, o título É hora de ativar o novo ano letivo, a confirmação de ciência marcada e o botão Ativar novo ano letivo liberado.", "Ativação do novo ano letivo, com confirmação de ciência"),
-        { type: "divider" },
         { type: "subheading", text: "Uma etapa educacional por vez" },
         {
           type: "text",
           text: "A migração de estudantes foi dividida por etapa educacional. Cada uma mostra o total de turmas e estudantes e o próprio status, então a escola escolhe por onde começar e acompanha o que falta.",
         },
         screen("etapas", 1115, 759, "Três passos à esquerda, com Estudantes em andamento. À direita, Educação infantil, Ensino fundamental, Ensino médio e Extracurricular, cada etapa com total de turmas e estudantes e o status A fazer.", "Etapas educacionais com quantidades e status"),
-        { type: "divider" },
         { type: "subheading", text: "Organizar as turmas dentro do próprio fluxo" },
         {
           type: "text",
@@ -235,7 +228,6 @@ Para apoiar essa conversa, montei uma tabela de dependências. Ela reúne 14 sit
         },
         screen("estudantes", 1121, 1419, "Lista de turmas do 1º e do 2º ano, cada uma com um campo de destino. A turma 1º Ano A está aberta, com oito estudantes selecionados, e o botão Criar turma aparece acima da lista.", "Seleção de estudantes e turma de destino"),
         screen("criar-turma-janela", 1504, 696, "Janela Criar turma aberta sobre a lista de turmas, com os campos nome e etapa mais ano escolar e os botões Cancelar e Criar turma.", "Criação de turma sem sair do fluxo"),
-        { type: "divider" },
         { type: "subheading", text: "Conferir antes de seguir" },
         {
           type: "text",
@@ -245,7 +237,6 @@ Para apoiar essa conversa, montei uma tabela de dependências. Ela reúne 14 sit
       ],
     },
     {
-      divider: true,
       blocks: [
         { type: "heading", text: "Um fluxo guiado, do aviso à confirmação" },
         {
@@ -265,7 +256,6 @@ Para apoiar essa conversa, montei uma tabela de dependências. Ela reúne 14 sit
       ],
     },
     {
-      divider: true,
       blocks: [
         { type: "heading", text: "O que ficou desse projeto" },
         {
