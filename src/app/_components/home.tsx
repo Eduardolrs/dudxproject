@@ -1,8 +1,8 @@
 /* eslint-disable @next/next/no-img-element */
-import Image from "next/image";
 import Link from "next/link";
 import { about, profileLinks, projects } from "@/data/portfolio";
 import { CoverTransition } from "./page-transition";
+import { ProjectCover } from "./project-cover";
 import { Site } from "./site";
 import styles from "./home.module.css";
 
@@ -32,29 +32,15 @@ export function HomePage() {
         />
       </section>
 
-      <section className={styles.projects} id="projetos">
-        <h2>Projetos</h2>
+      <section className={styles.projects} id="projetos" aria-label="Projetos">
         <div className={styles.grid}>
-          {projects.map(({ slug, title, description, thumb }) => (
+          {projects.map(({ slug, title, description, cover }) => (
             <Link className={styles.card} href={`/${slug}`} key={slug}>
               <CoverTransition slug={slug}>
-                <div className={styles.cover}>
-                  <Image
-                    src={thumb.src}
-                    alt={thumb.alt}
-                    width={thumb.width}
-                    height={thumb.height}
-                    quality={85}
-                    sizes="(max-width: 699px) 160vw, (max-width: 999px) 80vw, 510px"
-                    style={{ objectPosition: thumb.position }}
-                  />
-                  <span className={styles.cta} aria-hidden="true">
-                    Ver projeto →
-                  </span>
-                </div>
+                <ProjectCover {...cover} />
               </CoverTransition>
               <div className={styles.cardText}>
-                <h3>{title}</h3>
+                <h2>{title}</h2>
                 <p>{description}</p>
               </div>
             </Link>
